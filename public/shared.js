@@ -34,8 +34,11 @@ function errorForm(e,form=dialog){const n=form?.querySelector('.form-error');if(
 function clearSpeech(){window.speechSynthesis?.cancel()}
 function read(t){if(!('speechSynthesis' in window)){flash('Read-aloud is unavailable in this browser.');return}if(window.speechSynthesis.speaking){clearSpeech();return}const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.88;window.speechSynthesis.speak(u);}
 function route(hash){if(location.hash===`#${hash}`)window.dispatchEvent(new HashChangeEvent('hashchange'));else location.hash=hash;}
-function header(active='library'){
- return `<header class="site-head"><div class="head-inner"><a class="brand" href="#home" aria-label="Plotlight home"><img src="/book.svg" alt="">Plotlight<span class="brand-divider"></span><span class="brand-sub">Reading Studio</span></a><nav aria-label="Main navigation">
+function header(active='library', homepage=false){
+ const brandMark = homepage
+  ? '<img class="school-logo" src="/art/rawafid-school-logo.png" alt="Rawafid School" width="56" height="56">'
+  : '<img src="/book.svg" alt="">';
+ return `<header class="site-head"><div class="head-inner"><a class="brand" href="#home" aria-label="${homepage?'Rawafid School, Plotlight home':'Plotlight home'}">${brandMark}Plotlight<span class="brand-divider"></span><span class="brand-sub">Reading Studio</span></a><nav aria-label="Main navigation">
  <a href="#library" class="${active==='library'?'active':''}">${bi('stack',17)}Lesson library</a><a href="#missions" class="${active==='missions'?'active':''}">${bi('flag',17)}My missions</a></nav><div class="head-actions">${state.user?`<button class="btn quiet" data-a="account">${bi('user',17)}<span>${esc(state.user.name)}</span></button>${state.user.role==='teacher'?`<a class="btn primary small" href="#teacher">Teacher space</a>`:''}`:`<button class="btn quiet" data-a="teacher">${bi('cap',18)}<span>Teacher sign in</span></button><button class="btn primary small" data-a="student">${bi('user',16)}Student sign in</button>`}</div></div></header>`;
 }
 const footer=()=>`<footer><a class="footbrand" href="#home">${bi('book',19)} Plotlight</a><span>Grade 6 Reading Studio</span><a href="#library">Lesson library</a></footer>`;
