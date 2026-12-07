@@ -1,0 +1,1557 @@
+[
+  {
+    "id": 1,
+    "title": "Story elements",
+    "hook": "The Lighthouse Lantern",
+    "goal": "Name the people, place, problem, and solution in a story.",
+    "rule": "Characters are the people or animals in a story. The setting tells where and when it happens. The conflict is the problem. The resolution tells how the problem ends.",
+    "steps": [
+      "Name who is there.",
+      "Find the place, time, and problem.",
+      "Tell which action solves the problem."
+    ],
+    "passage": "At dusk, Lina climbed the lighthouse stairs with her uncle. Outside, a storm hid the harbor wall. Then the main light went dark. A fishing boat was heading for the rocks.\nLina spotted an old brass lantern. Her uncle lit it. Lina held it high beside the window. The boat turned toward the safe opening in the wall.",
+    "modelClue": "the main light went dark",
+    "model": "I notice the words “the main light went dark.” The boat is near rocks, so losing the light puts the boat in danger. I have found the conflict.",
+    "practice": [
+      {
+        "q": "Which words tell both where and when the story happens?",
+        "options": [
+          "Lina and her uncle",
+          "In a lighthouse at dusk",
+          "Beside a brass lantern"
+        ],
+        "correct": 1,
+        "why": "The lighthouse tells where. Dusk, when daylight starts to fade, tells when.",
+        "hint": "Look at the first sentence for a place and a time."
+      },
+      {
+        "q": "What shows the problem is solved?",
+        "options": [
+          "The boat turns toward the safe opening.",
+          "Lina climbs the lighthouse stairs.",
+          "The main light goes dark."
+        ],
+        "correct": 0,
+        "why": "The boat changes direction and moves away from the rocks.",
+        "hint": "Read the last sentence. What changes for the boat?"
+      }
+    ],
+    "exit": "Name one character. Explain how their action helps solve the problem. Use a detail from the story.",
+    "frame": "The boat is in danger because ____. To help, ____.",
+    "missionPassage": "On Friday afternoon, Sami and Tala set up a puppet stage in the school yard. Wind lifted the paper screen off its hooks. The younger children were already sitting down. Tala fetched two heavy clips from the art room. Sami clipped the screen to the frame. When the wind blew again, the screen stayed still and the show began.",
+    "missionTask": "Give the characters, setting, and conflict. Explain how one action leads to the resolution.",
+    "lookFor": [
+      "Names the children, the school yard on Friday afternoon, and the loose screen.",
+      "Connects the clips to the screen staying in place for the show.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Names a character and an action.",
+      "Explains how the action helps solve the problem.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Sequence of events",
+    "hook": "The Dropped Baton",
+    "goal": "Put events in order and explain how one event leads to the next.",
+    "rule": "Sequence means the order of events. Look for time words, then check which action has to happen first.",
+    "steps": [
+      "Find the first action.",
+      "List the next actions in order.",
+      "Check the order against the ending."
+    ],
+    "passage": "The whistle blew. Nour ran the first part of the relay, holding a red baton. A relay is a race in which runners take turns. Near the line, the baton slipped from her hand.\nShe picked it up before passing it to Ali. Only then did Ali start his part of the race. He crossed the finish line with the baton.",
+    "modelClue": "before passing it to Ali",
+    "model": "I read “before passing it to Ali.” Nour needs the baton in her hand to pass it. Picking it up comes first, even if I forget the word before.",
+    "practice": [
+      {
+        "q": "What happens right after the baton slips?",
+        "options": [
+          "Ali crosses the finish line.",
+          "The whistle blows.",
+          "Nour picks up the baton."
+        ],
+        "correct": 2,
+        "why": "Nour picks it up before she hands it to Ali.",
+        "hint": "Find the sentence after the baton falls."
+      },
+      {
+        "q": "Which pair of events is in the correct order?",
+        "options": [
+          "Ali receives the baton, then starts running.",
+          "Ali finishes, then Nour picks up the baton.",
+          "Nour passes the baton, then it slips from her hand."
+        ],
+        "correct": 0,
+        "why": "Ali begins his part after Nour gives him the baton.",
+        "hint": "Read the sentence beginning “Only then.”"
+      }
+    ],
+    "exit": "Retell three events from the moment the baton slips. Include one time word from the passage as evidence.",
+    "frame": "First, the baton ____. Before ____, Nour ____. Then ____.",
+    "missionPassage": "Hadi carried an empty bottle to the school fountain. Before filling it, he washed sand off the lid. He filled the bottle, but water dripped onto his shoes. He checked the bottom and found a small crack. After he poured the water into a spare bottle, he put the cracked one in the recycling bin.",
+    "missionTask": "Start with washing the lid. Put four actions in order and explain why Hadi checked the bottom of the bottle.",
+    "lookFor": [
+      "Orders four events in a sequence supported by the passage.",
+      "Links the dripping water to Hadi checking for a crack.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Retells three events in the correct order.",
+      "Uses a time word from the passage.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Cause and effect",
+    "hook": "Rain on the Roof",
+    "goal": "Explain why something happens and what happens as a result.",
+    "rule": "A cause is the reason something happens. An effect is the result. An event might be both a result and the cause of the next event.",
+    "steps": [
+      "Find a change.",
+      "Ask what made it happen.",
+      "Link the reason and result with because."
+    ],
+    "passage": "Rain beat against the school greenhouse on the roof. Dry leaves covered its only drain, the opening where water flows out. Water rose across the floor and reached a tray of seeds.\nMira pulled the leaves away. The water rushed down the drain. The floor dried in the afternoon sun, so her class moved the seed trays back into place.",
+    "modelClue": "Dry leaves covered its only drain",
+    "model": "I read “Dry leaves covered its only drain.” A blocked drain keeps water inside. The leaves are a cause. The rising water is an effect.",
+    "practice": [
+      {
+        "q": "Why did water rush down the drain?",
+        "options": [
+          "The class moved the trays.",
+          "Mira cleared the leaves.",
+          "More rain fell."
+        ],
+        "correct": 1,
+        "why": "Clearing the leaves opened a path for the water.",
+        "hint": "Look for Mira’s action just before the water rushed away."
+      },
+      {
+        "q": "Which effect follows the floor drying?",
+        "options": [
+          "Rain beats against the roof.",
+          "Leaves cover the drain.",
+          "The class puts the trays back."
+        ],
+        "correct": 2,
+        "why": "The word “so” links a dry floor to the class moving the trays back.",
+        "hint": "Look after the word “so” in the last sentence."
+      }
+    ],
+    "exit": "Explain how clearing the drain helped the class use the floor again. Give two linked effects from the passage.",
+    "frame": "When Mira ____, the water ____. Later, the class ____.",
+    "missionPassage": "The art club hung paper birds beside an open window. A gust of wind lifted the lightest bird off its string. It landed in a cup of blue paint. Layla wiped the edge of the cup and closed the window. With the air still, the rest of the birds hung quietly above the table.",
+    "missionTask": "Explain what caused the first bird to fall into the paint and why the remaining birds stopped moving. Use one detail for each.",
+    "lookFor": [
+      "Connects the gust through the window to the falling bird.",
+      "Connects closing the window to the still air and the birds hanging quietly.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Identifies clearing the drain as the cause.",
+      "Links two effects in the order they happen.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Making inferences",
+    "hook": "Footprints in the Studio",
+    "goal": "Use clues and what you know to explain an idea the writer leaves unstated.",
+    "rule": "An inference is a sensible idea you work out from text clues and what you already know. Your clues should support your idea.",
+    "steps": [
+      "Pick a clue you see in the text.",
+      "Add something you already know.",
+      "State an idea both pieces support."
+    ],
+    "passage": "Noor pushed open the pottery studio door after lunch. A trail of wet footprints led from the sink to a stool. A sponge lay on the floor. On the stool stood a clay bowl with one smooth side and one rough side.\nNoor touched neither the bowl nor the tools. She set her bag beside a different stool.",
+    "modelClue": "wet footprints led from the sink to a stool",
+    "model": "I read “wet footprints led from the sink to a stool.” I know shoes leave wet marks after they touch water. I infer someone walked from the sink with wet shoes.",
+    "practice": [
+      {
+        "q": "Which detail suggests the bowl is unfinished?",
+        "options": [
+          "It has one smooth side and one rough side.",
+          "Noor enters after lunch.",
+          "Noor carries a bag."
+        ],
+        "correct": 0,
+        "why": "Only one side has been smoothed. The work looks partly done.",
+        "hint": "Look closely at the two sides of the bowl."
+      },
+      {
+        "q": "Which idea best explains why Noor chooses a different stool?",
+        "options": [
+          "She dislikes making bowls.",
+          "She wants to leave someone’s work undisturbed.",
+          "The stool beside the sink is broken."
+        ],
+        "correct": 1,
+        "why": "She sees partly finished work and leaves both the bowl and the tools alone.",
+        "hint": "Think about someone else’s unfinished project."
+      }
+    ],
+    "exit": "What do you infer about Noor’s choice of stool? Give a clue and explain what you know about sharing a workspace.",
+    "frame": "I think Noor ____. The text says ____. I know ____.",
+    "missionPassage": "During lunch, Adam stopped beside the classroom door. He heard the soft tap of scissors. Through the glass, he saw classmates fold a large sheet of colored paper. When he reached for the handle, his friend slid the paper beneath a book. A birthday candle stood beside a plate on the teacher’s desk.",
+    "missionTask": "What might the classmates be preparing? Give two clues and explain how the clues support your inference.",
+    "lookFor": [
+      "Suggests a surprise birthday celebration or card.",
+      "Connects two text clues, such as hiding the paper and the birthday candle, to the inference.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Makes a reasonable inference about Noor.",
+      "Connects a text clue with knowledge about sharing.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Theme",
+    "hook": "The Last Seat",
+    "goal": "Explain a story’s message in a full sentence.",
+    "rule": "A topic names the subject in a word or two. A theme is a message about life you work out from the characters’ choices and what happens next.",
+    "steps": [
+      "Name a choice the character makes.",
+      "Notice what happens next.",
+      "Turn the lesson into a sentence about life."
+    ],
+    "passage": "On the bus home, Rami and his sister Salma raced to the last seat. Rami got there first. When the bus turned, Salma’s heavy art folder bumped against her knees.\nRami stood and took the folder. Salma sat for three stops. Then she stood, took the folder back, and offered Rami the seat. They rode home smiling.",
+    "modelClue": "offered Rami the seat",
+    "model": "I notice Salma “offered Rami the seat” after he helped her. Sharing is the topic. A message grows from both choices: a small kindness often leads to another.",
+    "practice": [
+      {
+        "q": "Which choice is a theme?",
+        "options": [
+          "A crowded bus",
+          "A heavy art folder",
+          "Taking turns helps both people."
+        ],
+        "correct": 2,
+        "why": "This is a message about life. The other choices name things in the story.",
+        "hint": "Look for a whole idea you might use beyond this bus ride."
+      },
+      {
+        "q": "Which pair of details best supports a theme of sharing?",
+        "options": [
+          "Rami stands for Salma, then Salma offers him the seat.",
+          "The bus turns, and a folder bumps Salma.",
+          "They ride a bus home and carry a folder."
+        ],
+        "correct": 0,
+        "why": "Both children make a choice to share the seat.",
+        "hint": "Look for a helpful choice from each character."
+      }
+    ],
+    "exit": "Write one theme in your own words. Explain how Rami’s first choice and Salma’s later choice support it.",
+    "frame": "One message is ____. I see it when Rami ____ and Salma ____.",
+    "missionPassage": "At the chess club, Jana lost three games to one player. She wanted to pack away the pieces. Instead, she asked the player to show her one move she had missed. At home she tried the move with her brother. The next week she spotted the same opening during a game and smiled before moving her knight.",
+    "missionTask": "State a theme in a full sentence. Use one choice Jana makes and one later event to support it.",
+    "lookFor": [
+      "States a transferable message about learning from mistakes or asking for help.",
+      "Connects Jana seeking advice or practicing to her later recognition of the move.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "States a lesson in their own words.",
+      "Connects both characters’ choices to the theme.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Text evidence",
+    "hook": "A Route Through the Harbor",
+    "goal": "Choose words from a passage to support an answer and explain the link.",
+    "rule": "Text evidence is a detail from a passage used to support an answer. Quotation marks show the writer’s exact words.",
+    "steps": [
+      "Give your answer.",
+      "Choose a short quote or a precise detail.",
+      "Explain how it supports your answer."
+    ],
+    "passage": "At the harbor, Sami spread a map beside his compass. Two routes led to the island dock. The shorter route crossed shallow water. A note beside it read, “Rocks show at low tide.”\nSami looked out. Dark rocks stood above the water. He traced the longer route with his finger and showed it to the boat captain.",
+    "modelClue": "Rocks show at low tide.",
+    "model": "I think the short route is risky now. The note says, “Rocks show at low tide.” Sami sees exposed rocks. The two details tell me the water is low.",
+    "practice": [
+      {
+        "q": "Which line directly supports the idea of low water now?",
+        "options": [
+          "Two routes led to the island dock.",
+          "Dark rocks stood above the water.",
+          "Sami spread a map beside his compass."
+        ],
+        "correct": 1,
+        "why": "Rocks sticking out of the water match the map’s clue about low tide.",
+        "hint": "Choose a detail Sami sees outside."
+      },
+      {
+        "q": "Which sentence explains the evidence?",
+        "options": [
+          "The word harbor has six letters.",
+          "Sami has a map.",
+          "The exposed rocks match the map’s warning, so he chooses the longer route."
+        ],
+        "correct": 2,
+        "why": "This sentence links an observation to Sami’s decision.",
+        "hint": "Look for an explanation connecting the rocks with a choice."
+      }
+    ],
+    "exit": "Why does Sami show the captain the longer route? Quote a short detail and explain how it supports your answer.",
+    "frame": "Sami chooses it because ____. The words “____” show ____.",
+    "missionPassage": "At rehearsal, Dalia asked for a moment before the music began. She tightened a loose string on her violin, played one quiet note, and frowned. She turned the small peg again. After a second note, she nodded to the conductor. This time, the violin’s sound matched the note from the piano.",
+    "missionTask": "How do you know Dalia wanted to fix the sound? Use a short quote and explain how it supports your answer.",
+    "lookFor": [
+      "Gives a relevant, accurate quote about the string, peg, notes, or matching sounds.",
+      "Explains how adjusting or testing the string supports the idea of tuning.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Explains why Sami chooses the longer route.",
+      "Quotes a relevant detail and links it to the answer.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Central idea and details",
+    "hook": "A Clear Path to Sea",
+    "goal": "Tell the main point of an information text and support it with two details.",
+    "rule": "The central idea is the most important point a writer makes about a topic. Supporting details give facts, examples, or reasons for this point.",
+    "steps": [
+      "Name the topic.",
+      "Ask what most details teach about it.",
+      "Check your idea against two details."
+    ],
+    "passage": "At one beach, volunteers help young sea turtles reach the water. Before nesting season, they remove loose fishing line from the sand. At night, they ask nearby shops to dim bright lights so the young turtles turn toward the sea.\nIn the morning, the volunteers fill deep holes left by visitors. The flat sand gives the turtles a clearer path.",
+    "modelClue": "volunteers help young sea turtles reach the water",
+    "model": "I read “volunteers help young sea turtles reach the water.” Clearing fishing line and filling holes both support this point. One idea covers several details.",
+    "practice": [
+      {
+        "q": "Which sentence gives the central idea?",
+        "options": [
+          "Volunteers make the trip to the sea safer for young turtles.",
+          "Some shops stand near the beach.",
+          "Visitors sometimes dig deep holes in sand."
+        ],
+        "correct": 0,
+        "why": "It covers the work with fishing line, lights, and holes.",
+        "hint": "Choose the idea supported by the whole passage."
+      },
+      {
+        "q": "Which detail shows volunteers clear a physical barrier?",
+        "options": [
+          "The work takes place at night.",
+          "They fill deep holes in the sand.",
+          "Some shops have bright lights."
+        ],
+        "correct": 1,
+        "why": "Filling holes makes the sand easier for turtles to cross.",
+        "hint": "A physical barrier is something blocking the turtles’ way."
+      }
+    ],
+    "exit": "Give the central idea in your own words. Choose two different actions and explain how both help the turtles.",
+    "frame": "The writer’s main point is ____. The volunteers ____ and ____.",
+    "missionPassage": "A school garden offers useful jobs to different insects. Bees carry pollen as they visit bean flowers, helping the plants grow beans. Ladybugs eat small insects feeding on the leaves. Beetles break fallen leaves into tiny pieces. As these pieces decay, they add material to the soil where new plants grow.",
+    "missionTask": "Write the central idea of the garden passage. Support it with two details about different insects.",
+    "lookFor": [
+      "Explains how several insects help the school garden.",
+      "Gives two accurate insect roles from the passage.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "States the central idea in their own words.",
+      "Links two different details to the central idea.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Summarizing",
+    "hook": "A Bike for Friday",
+    "goal": "Retell the most important ideas in a few clear sentences using your own words.",
+    "rule": "A summary tells the main events or ideas in a shorter form. Keep the important parts, use your own words, and leave out personal opinions.",
+    "steps": [
+      "Find the main problem or idea.",
+      "Choose the actions and result that matter most.",
+      "Retell them briefly in your own words."
+    ],
+    "passage": "On Thursday, Yara and Bilal found the class delivery bike beside the school gate. Its front tire was flat. Letters for the library needed to go out on Friday.\nBilal filled a bowl with water. They dipped the tire’s inner tube into it. Bubbles rose from a tiny hole. Yara patched the hole and pumped up the tire. On Friday the letters reached the library.",
+    "modelClue": "Its front tire was flat.",
+    "model": "“Its front tire was flat.” Without this problem, the search for a hole makes little sense. I keep the flat tire and the repair in my summary. I leave out the bowl.",
+    "practice": [
+      {
+        "q": "Which detail matters most in a short summary?",
+        "options": [
+          "The bike stood beside the school gate.",
+          "Bilal used a bowl.",
+          "Yara repaired the hole in the tube."
+        ],
+        "correct": 2,
+        "why": "Fixing the hole solves the problem and allows the delivery.",
+        "hint": "Ask which action makes the ending possible."
+      },
+      {
+        "q": "Which sentence belongs in an objective summary, a summary based on the text?",
+        "options": [
+          "Two students fixed a flat tire so the library letters arrived on time.",
+          "Yara is the best mechanic in the school.",
+          "The students should have used a bigger bowl."
+        ],
+        "correct": 0,
+        "why": "It retells the problem, action, and result. The other sentences add opinions.",
+        "hint": "Choose the sentence another reader could check in the passage."
+      }
+    ],
+    "exit": "Summarize the bike story in two sentences. Include the problem, the repair, and the result. Use your own words.",
+    "frame": "Two students needed to ____, but ____. After they ____, ____.",
+    "missionPassage": "When the school bell rang, the reading club found its book box empty. A pencil and a green button lay in the bottom. A sign on the wall said the books had moved to the upstairs hall. Two members brought them back on a small cart. The club shared the books and began reading before break ended.",
+    "missionTask": "Write a two-sentence summary in your own words. Include the club’s problem, the action taken, and the result.",
+    "lookFor": [
+      "Includes missing books, retrieving them, and the club beginning to read.",
+      "Uses a brief, neutral retelling and leaves out the pencil and button.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Includes the problem, the repair, and the outcome.",
+      "Uses two sentences in their own words.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Context clues",
+    "hook": "The Robot on the Bench",
+    "goal": "Use nearby words to work out a new word.",
+    "rule": "Context clues are words around an unfamiliar word. They give hints about its meaning.",
+    "steps": [
+      "Find the unfamiliar word.",
+      "Look nearby for an example, action, or opposite.",
+      "Try your meaning in the sentence."
+    ],
+    "passage": "Nour set a small robot on the workbench. One wheel was jammed. It stayed in place even when she pushed it. She lifted the robot and found a bit of string around the wheel. With a small hook, she removed the string. This time the wheel spun, and the robot rolled toward her elbow.",
+    "modelClue": "It stayed in place even when she pushed it.",
+    "model": "I do not know “jammed.” I read on. “It stayed in place even when she pushed it” tells me the wheel would not move. I try “stuck” in the first sentence about the wheel. It fits.",
+    "practice": [
+      {
+        "q": "Which word is closest in meaning to “jammed”?",
+        "options": [
+          "Tiny",
+          "Stuck",
+          "Missing"
+        ],
+        "correct": 1,
+        "why": "A stuck wheel stays in place when someone pushes it.",
+        "hint": "Picture what happens when Nour pushes the wheel."
+      },
+      {
+        "q": "Which action shows the wheel is no longer jammed?",
+        "options": [
+          "Nour lifts the robot.",
+          "Nour finds some string.",
+          "The robot rolls toward her elbow."
+        ],
+        "correct": 2,
+        "why": "The rolling robot shows the wheel moves again.",
+        "hint": "Look for what the robot does after Nour removes the string."
+      }
+    ],
+    "exit": "Explain what “jammed” means. Quote a clue from the passage and tell how it helped you.",
+    "frame": "I think “jammed” means ___. The words “___” helped because ___.",
+    "missionPassage": "Rami packed his model bridge for the school fair. The middle section was fragile. When his sleeve brushed it, one thin stick snapped. He repaired the stick and wrapped the bridge in a soft towel. His friend offered to put a heavy toolbox on top. Rami quickly shook his head.",
+    "missionTask": "Work out the meaning of “fragile.” Give two clues from Rami’s actions or the bridge itself. Explain how each clue helped.",
+    "lookFor": [
+      "Gives a meaning close to “easily broken.”",
+      "Uses two details and explains how each supports the meaning.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Language & voice",
+    "exitCriteria": [
+      "Gives a meaning for “jammed” that fits.",
+      "Explains how a nearby phrase supports the meaning.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Character change",
+    "hook": "The Last Olive Basket",
+    "goal": "Explain how a character changes and what causes the change.",
+    "rule": "A character changes when an event leads them to think, feel, or act differently.",
+    "steps": [
+      "Notice the character’s first choice.",
+      "Find an event that affects the character.",
+      "Compare the character’s first and last choices."
+    ],
+    "passage": "Mira joined the olive harvest and chose the biggest basket. “I’ll fill mine first,” she said. Near the wall, her little cousin dropped his olives. He stood still, staring at the dirt. Mira looked at her half-full basket, then set it down. She helped him gather every olive. When they reached the shed, she let him carry their basket inside.",
+    "modelClue": "Mira looked at her half-full basket, then set it down.",
+    "model": "At first, Mira wants to finish first. When she sees her cousin lose his olives, she puts her own basket down. Her choice shows his need matters more to her now than winning.",
+    "practice": [
+      {
+        "q": "What does Mira care about most at first?",
+        "options": [
+          "Filling her own basket first",
+          "Finding the shed",
+          "Teaching her cousin to pick olives"
+        ],
+        "correct": 0,
+        "why": "Her words “I’ll fill mine first” show her first goal.",
+        "hint": "Read Mira’s first spoken words."
+      },
+      {
+        "q": "Which event helps Mira change?",
+        "options": [
+          "She reaches the shed.",
+          "Her cousin drops his olives.",
+          "She chooses the biggest basket."
+        ],
+        "correct": 1,
+        "why": "Seeing his spilled olives gives her a reason to stop and help.",
+        "hint": "Find the moment before Mira sets her basket down."
+      }
+    ],
+    "exit": "How does Mira change? Use one detail from the beginning and one from the end.",
+    "frame": "At first, Mira ___. After ___ happens, she ___. This shows ___.",
+    "missionPassage": "Tarek kept his sketchbook shut at art club. When Aya asked to see a page, he tucked it under his chair. Later, Aya showed him a drawing with three crossed-out doors. “I change my work all the time,” she said. Tarek opened his book to a crooked tower. “Which window should I fix first?” he asked.",
+    "missionTask": "Explain how Tarek changes. Use his first action, the event that affects him, and something he does at the end.",
+    "lookFor": [
+      "Names a change from hiding his work to sharing it.",
+      "Connects Aya’s example to Tarek’s final action using the passage.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Describes how Mira changes.",
+      "Uses details from the beginning and end.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Word choice and tone",
+    "hook": "The Empty Violin Case",
+    "goal": "Explain how a writer’s words show an attitude.",
+    "rule": "Tone is the writer’s or speaker’s attitude. Words have a basic meaning and often carry a feeling as well.",
+    "steps": [
+      "Find a word with a strong feeling.",
+      "Try a word with a similar basic meaning.",
+      "Ask how the feeling changes."
+    ],
+    "passage": "The music room was empty except for an open violin case. On the blue cloth lay one old bow. Its handle was worn smooth by my grandfather’s thumb. I cradled it in both hands. Outside, students called to each other. I stayed a little longer before I closed the lid.",
+    "modelClue": "I cradled it in both hands.",
+    "model": "“Cradled” and “held” both describe holding something. “Cradled” makes me picture gentle hands protecting the bow. I hear affection in the narrator’s words.",
+    "practice": [
+      {
+        "q": "Which word in the passage most clearly suggests gentle care?",
+        "options": [
+          "Open",
+          "Outside",
+          "Cradled"
+        ],
+        "correct": 2,
+        "why": "“Cradled” suggests holding something gently and protectively.",
+        "hint": "Look at the narrator’s hands."
+      },
+      {
+        "q": "Suppose the narrator says, “I grabbed it.” How does the tone change?",
+        "options": [
+          "It feels more hurried.",
+          "It feels more peaceful.",
+          "It feels more sleepy."
+        ],
+        "correct": 0,
+        "why": "“Grabbed” suggests a quick movement. “Cradled” gives the moment a gentler feeling.",
+        "hint": "Act out grabbing a pencil. Then act out cradling it."
+      }
+    ],
+    "exit": "What attitude does the narrator show toward the bow? Choose one word or phrase and explain the feeling it adds.",
+    "frame": "The narrator feels ___. The words “___” suggest this because ___.",
+    "missionPassage": "The final bell rang. Everyone else left for the bus, but I lingered beside the classroom door. On the wall, a paper kite still had my name on it. One corner had come loose. I smoothed it against the wall and took one last look before stepping into the hall.",
+    "missionTask": "Compare “lingered” with “waited.” Explain which word better shows how the narrator feels about leaving. Use another detail as evidence.",
+    "lookFor": [
+      "Explains the feeling of wanting to stay in “lingered.”",
+      "Supports the interpretation with another action or phrase.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Language & voice",
+    "exitCriteria": [
+      "Describes the narrator’s attitude toward the bow.",
+      "Explains how one word creates the tone.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Figurative language",
+    "hook": "Ink Above the Harbor",
+    "goal": "Use a comparison to picture a scene and explain its effect.",
+    "rule": "Figurative language helps us picture something in a new way. A simile compares using “like” or “as.” A metaphor says one thing is another.",
+    "steps": [
+      "Find two things the writer links.",
+      "Name a quality they share.",
+      "Explain the picture or feeling the comparison creates."
+    ],
+    "passage": "At sunset, Lina watched swallows above the harbor. The birds were dots of ink on the orange sky. Then the whole flock turned together. It curved like a ribbon in the wind. Lina held her pencil still. How would she fit so much movement into one drawing before the light faded?",
+    "modelClue": "The birds were dots of ink on the orange sky.",
+    "model": "The writer calls the birds “dots of ink.” This metaphor links distant birds to small dark marks. I picture tiny black shapes standing out against the bright sky.",
+    "practice": [
+      {
+        "q": "What does the ribbon simile help you picture?",
+        "options": [
+          "The birds have orange feathers.",
+          "The flock bends smoothly as it turns.",
+          "The birds are tied together."
+        ],
+        "correct": 1,
+        "why": "A ribbon curves in the wind, like the moving line of birds.",
+        "hint": "Look for the action shared by a ribbon and a flying flock."
+      },
+      {
+        "q": "Which phrase makes a comparison without using “like” or “as”?",
+        "options": [
+          "At sunset",
+          "Lina held her pencil still",
+          "The birds were dots of ink"
+        ],
+        "correct": 2,
+        "why": "The phrase calls the birds dots of ink. This makes it a metaphor.",
+        "hint": "Look for a name from the world of drawing used for the birds."
+      }
+    ],
+    "exit": "Choose the ink comparison or the ribbon comparison. Explain what it helps you see and which two things share a quality.",
+    "frame": "The writer compares ___ to ___. Both ___. I picture ___.",
+    "missionPassage": "The fishing boat reached the bay before dawn. Water lay flat around it. The bay was a sheet of glass. Then a fish jumped beside the boat. Rings spread across the water like bracelets growing wider. Hadi leaned over the side until the last ring reached the shadow of the boat.",
+    "missionTask": "Choose one comparison. Name its type, explain the shared quality, and tell what it helps you picture about the water.",
+    "lookFor": [
+      "Identifies the comparison and correctly names simile or metaphor.",
+      "Explains the shared quality and its effect on the picture of the bay.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Language & voice",
+    "exitCriteria": [
+      "Identifies both things in the comparison.",
+      "Explains a shared quality and its effect.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Point of view",
+    "hook": "One Kick, Two Views",
+    "goal": "Compare how two narrators see the same event.",
+    "rule": "Point of view is the position from which a story is told. A first-person narrator uses “I” and tells their own thoughts and experiences.",
+    "steps": [
+      "Find who tells each part.",
+      "Check what each narrator sees or knows.",
+      "Compare their explanations of the same moment."
+    ],
+    "passage": "Sami, striker: I saw our captain lift one hand. I thought he wanted a pass. I tapped the ball across the wet grass. It sailed past him. Why had he stopped running?\n\nJad, captain: My shoe slid in the mud. I lifted a hand for balance. From the ground, I watched Sami’s pass roll past the spot where I had been.",
+    "modelClue": "I lifted a hand for balance.",
+    "model": "Sami thinks the raised hand asks for a pass. Jad tells us, “I lifted a hand for balance.” Because Jad tells his own part, I learn why the signal means something different to each player.",
+    "practice": [
+      {
+        "q": "Which detail does Sami know before he passes?",
+        "options": [
+          "He sees Jad lift a hand.",
+          "Jad is reaching for balance.",
+          "Jad’s shoe has slipped."
+        ],
+        "correct": 0,
+        "why": "Sami sees the hand. He guesses its meaning before Jad explains it.",
+        "hint": "Read only Sami’s account."
+      },
+      {
+        "q": "What does Jad’s account add?",
+        "options": [
+          "The final score of the match",
+          "The reason his hand went up",
+          "The name of the other team"
+        ],
+        "correct": 1,
+        "why": "Jad tells us he slips and raises his hand to stay balanced.",
+        "hint": "Which question in Sami’s account does Jad help answer?"
+      }
+    ],
+    "exit": "Why do the players give different meanings to the raised hand? Use one detail from each narrator.",
+    "frame": "Sami thinks ___ because ___. Jad knows ___ because ___.",
+    "missionPassage": "Leen: From the back row, I saw the drummer stop in the middle of our song. He stared at the floor for a whole beat. I thought he had forgotten the music.\n\nOmar: My drumstick split. I dropped the broken half, reached for the spare beside my shoe, and joined the song again.",
+    "missionTask": "Explain what Leen thinks happened and what Omar knows. Give one detail from each account and explain why their views differ.",
+    "lookFor": [
+      "Describes both accounts of the pause accurately.",
+      "Connects their different knowledge to a detail from each account.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Explains each player’s interpretation.",
+      "Selects evidence from both narrators.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Author’s purpose",
+    "hook": "A Letter from the Harbor",
+    "goal": "Identify why an author writes and how the author shows a viewpoint.",
+    "rule": "Purpose is what a writer wants to do, such as explain, entertain, or persuade. Viewpoint is what the writer thinks about the subject.",
+    "steps": [
+      "Find the writer’s message or request.",
+      "Look for facts, examples, or feeling words.",
+      "Explain what the writer wants readers to think or do."
+    ],
+    "passage": "Dear Harbor Council,\nThree nights this month, boats have reached the pier after the lamps went out. Yesterday my father had to feel for the ropes in the dark. Please keep one lamp burning until the last boat returns. A single light would help every crew find its way home.\nMariam, daughter of a fisher",
+    "modelClue": "Please keep one lamp burning until the last boat returns.",
+    "model": "Mariam gives the council a specific request. “Please keep one lamp burning” shows she wants to persuade them to act. Her father’s trouble with the ropes gives a reason for her request.",
+    "practice": [
+      {
+        "q": "How does Mariam view a working lamp on the pier?",
+        "options": [
+          "As a decoration",
+          "As a waste of time",
+          "As a way to help boat crews"
+        ],
+        "correct": 2,
+        "why": "She writes about crews finding their way home and the difficulty of working in the dark.",
+        "hint": "What does the lamp help the crews do?"
+      },
+      {
+        "q": "Why does Mariam describe her father looking for ropes?",
+        "options": [
+          "To show a real difficulty caused by darkness",
+          "To teach readers how to tie a rope",
+          "To explain how lamps are made"
+        ],
+        "correct": 0,
+        "why": "The detail gives the council a reason to act on her request.",
+        "hint": "Connect the rope detail to her request for light."
+      }
+    ],
+    "exit": "What does Mariam want the council to do? Explain how one detail helps her persuade them.",
+    "frame": "Mariam wants the council to ___. She includes ___ to show ___.",
+    "missionPassage": "Dear School Garden Club,\nLast Tuesday, six students waited at the gate while the only watering can made its way down the row. Our bean plants bent in the noon sun. Please put a second watering can beside the gate. Two groups would be able to water at the same time and return to class sooner.\nNadine",
+    "missionTask": "State Nadine’s purpose and viewpoint. Quote one detail and explain how it supports her request.",
+    "lookFor": [
+      "Identifies the proposed action and Nadine’s view of the current problem.",
+      "Explains how a quoted detail supports her purpose.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "States the writer’s request.",
+      "Explains how a detail supports the purpose.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 15,
+    "title": "How a scene fits",
+    "hook": "The Paper Moon",
+    "goal": "Explain how one scene changes what happens later in a story.",
+    "rule": "A scene is one part of a story or play. Its place matters when it sets up a problem, a choice, or a later event.",
+    "steps": [
+      "Read what happens before the scene.",
+      "Find what changes during it.",
+      "Connect the change to something that happens later."
+    ],
+    "passage": "Before the show, Ali tied a paper moon above the stage. His friend Jo kept the spare string in her pocket.\n\nHalfway through the play, the moon fell. Jo stepped forward and offered her string. Ali tied a new knot while the actors sang.\n\nAt the end, the audience cheered under the moon. Ali bowed and pulled Jo forward to share the applause.",
+    "modelClue": "His friend Jo kept the spare string in her pocket.",
+    "model": "I notice the spare string before anything goes wrong. When the moon falls, Jo already has a way to help. The first scene prepares me for her part in the repair.",
+    "practice": [
+      {
+        "q": "Which change happens in the middle scene?",
+        "options": [
+          "The audience enters the room.",
+          "The moon falls and Jo helps fix it.",
+          "Ali takes a bow alone."
+        ],
+        "correct": 1,
+        "why": "The fall creates a problem and gives Jo a chance to act.",
+        "hint": "Read the part beginning “Halfway through the play.”"
+      },
+      {
+        "q": "Why does the ending include Jo in the bow?",
+        "options": [
+          "She sang the loudest.",
+          "She made the paper moon.",
+          "Her help kept the show going."
+        ],
+        "correct": 2,
+        "why": "The ending recognizes Jo’s action in the middle scene.",
+        "hint": "What would Ali have struggled to fix without Jo?"
+      }
+    ],
+    "exit": "Suppose the middle scene disappeared. Which action at the end would be harder to understand? Explain using details from both scenes.",
+    "frame": "Without the scene where ___, I would wonder why ___ at the end.",
+    "missionPassage": "Before the hike, Salma drew a red circle around the old bridge on her map. “This is our meeting place,” she told her group.\n\nAt the fork, fog covered the path. Two hikers took the left turn while the others went right.\n\nAn hour later, the whole group met beside the bridge. Salma folded the map and smiled.",
+    "missionTask": "Explain how the opening scene prepares us for the ending. Use one detail from each. What question would a reader have without the opening?",
+    "lookFor": [
+      "Connects the planned meeting place to the group meeting again.",
+      "Uses details from both scenes and explains what the opening clarifies.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Names an action in the ending.",
+      "Connects the middle scene to that action.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Reading drama",
+    "hook": "Behind the Blue Curtain",
+    "goal": "Use speech and stage directions to explain a character’s feelings.",
+    "rule": "Dialogue is what actors say. Stage directions give instructions for actions, voices, or movement. They often appear in brackets.",
+    "steps": [
+      "Read the words the character speaks.",
+      "Picture the action inside brackets.",
+      "Put the two clues together to explain a feeling."
+    ],
+    "passage": "[Behind a blue curtain. Mina holds her script.] \nMina: I know my first line.\n[She folds and unfolds the corner of the page.]\nRafi: We practiced it together. Look for me in the front row.\nMina: Will you sit where I see you?\n[Rafi nods. Mina lowers the script and steps into the light.]",
+    "modelClue": "[She folds and unfolds the corner of the page.]",
+    "model": "Mina says she knows her line. The stage direction shows her folding the page again and again. I picture restless hands. She knows the words and still feels nervous.",
+    "practice": [
+      {
+        "q": "Which line tells an actor what to do?",
+        "options": [
+          "[Rafi nods. Mina lowers the script and steps into the light.]",
+          "Rafi: We practiced it together.",
+          "Mina: I know my first line."
+        ],
+        "correct": 0,
+        "why": "The words in brackets tell the actors how to move on stage.",
+        "hint": "Find the part the audience will see the actors perform."
+      },
+      {
+        "q": "Which detail best suggests Mina feels ready to begin?",
+        "options": [
+          "She holds her script.",
+          "She steps into the light.",
+          "She asks where Rafi will sit."
+        ],
+        "correct": 1,
+        "why": "Stepping out from behind the curtain shows she is ready to face the audience.",
+        "hint": "Look at Mina’s final movement."
+      }
+    ],
+    "exit": "How does Rafi help Mina? Use one line of dialogue and one stage direction to explain her response.",
+    "frame": "Rafi says, “___.” Then Mina ___. This suggests ___.",
+    "missionPassage": "[A station platform. Sami keeps his ticket folded in his fist.]\nSami: I’ve never traveled on my own.\nAunt Hala: Read the number over the door. It matches your ticket.\n[Sami opens his hand, checks the number, and lifts his bag.]\nSami: This is my train. I’ll call you when I arrive.",
+    "missionTask": "Explain how Sami’s feelings change. Quote one spoken line and one stage direction. Tell what each clue shows.",
+    "lookFor": [
+      "Describes the shift from worry to greater confidence.",
+      "Explains the evidence from one spoken line and one stage direction.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "Explains how Rafi helps Mina.",
+      "Uses dialogue and a stage direction.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Text structure",
+    "hook": "The Beekeeper's Answer",
+    "goal": "Explain how an author arranges ideas to help a reader.",
+    "rule": "Text structure means the order and pattern of ideas. A writer might list steps, compare two things, explain a cause and its effects, or give a problem and a solution.",
+    "steps": [
+      "Name the job of the first part.",
+      "Name the job of the next part.",
+      "Explain how the two parts fit together."
+    ],
+    "passage": "Our school reporter asked the beekeeper about the new water tray. First, she described a problem. Bees needed water, but the sides of the deep bucket were too smooth. Bees slipped in.\nThen she explained her change. She filled a shallow tray with water and added flat stones. Now the bees stand on the stones while they drink.",
+    "modelClue": "the sides of the deep bucket were too smooth",
+    "model": "I read “the sides of the deep bucket were too smooth.” This tells me what went wrong. The next paragraph gives the bees a place to stand. The second part solves the problem in the first.",
+    "practice": [
+      {
+        "q": "What is the main job of the first paragraph?",
+        "options": [
+          "Compare two beekeepers.",
+          "Describe a problem.",
+          "List the steps for building a tray."
+        ],
+        "correct": 1,
+        "why": "The deep, smooth bucket made the bees slip. This problem explains why a change was needed.",
+        "hint": "Look for what went wrong before the beekeeper made a change."
+      },
+      {
+        "q": "Why does the reporter include the detail about the flat stones?",
+        "options": [
+          "To show how the solution works.",
+          "To explain why bees make honey.",
+          "To show how old the tray is."
+        ],
+        "correct": 0,
+        "why": "The stones give the bees a place to stand while they drink.",
+        "hint": "Think about what a bee does on a stone."
+      }
+    ],
+    "exit": "Name the structure of this report. Use one detail from each paragraph to explain your answer.",
+    "frame": "The report uses ____. In the first part, ____. In the next part, ____.",
+    "missionPassage": "Two reading groups keep track of borrowed books. Cedar Group writes each book title on a card and places the card in the reader's pocket on a wall chart. Pine Group types the title beside the reader's name on a tablet. Both groups check their records on Friday before anyone takes a new book.",
+    "missionTask": "Name the structure. Give one difference and one similarity. Explain how these details helped you identify the structure.",
+    "lookFor": [
+      "Names the structure and the job of each part.",
+      "Uses details from both parts to explain their connection.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Identifies the report’s structure.",
+      "Uses a detail from each paragraph.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Claims and evidence",
+    "hook": "The Refill Station Vote",
+    "goal": "Decide whether evidence supports a claim.",
+    "rule": "A claim is a point someone wants you to accept. Evidence is information you can check. A preference tells what someone likes. A preference alone does not prove what happened.",
+    "steps": [
+      "Find the point the writer makes.",
+      "Look for a count, observation, or other fact.",
+      "Ask if the evidence supports this exact point."
+    ],
+    "passage": "Maya wrote, “After our refill station opened, our class used fewer new plastic bottles.” She counted empty bottles in the class bin for five school days before the station opened and five school days after. The count fell from 48 to 16.\nOn another poster, Elias wrote, “This is the best refill station in town!” He said he loved its bright blue handle.",
+    "modelClue": "The count fell from 48 to 16.",
+    "model": "“The count fell from 48 to 16.” I can check these numbers. They support Maya's point about the class bin. They tell me nothing about other refill stations in town.",
+    "practice": [
+      {
+        "q": "Which detail is a fact someone could check?",
+        "options": [
+          "Blue handles look the best.",
+          "Everyone loves filling bottles.",
+          "The first count was 48 bottles."
+        ],
+        "correct": 2,
+        "why": "Someone could check Maya's count or records. The other lines give opinions or make an unsupported claim.",
+        "hint": "Which detail could you compare with a written record?"
+      },
+      {
+        "q": "What is missing from Elias's poster?",
+        "options": [
+          "The name of his favorite color.",
+          "A comparison with other stations.",
+          "A description of his own feelings."
+        ],
+        "correct": 1,
+        "why": "Calling one station the best in town requires a clear measure and information about other stations.",
+        "hint": "Notice how many stations he is talking about and how many he describes."
+      }
+    ],
+    "exit": "Which student's claim has stronger support? Quote one detail and explain why it fits the claim.",
+    "frame": "I choose ____ because the text says “____.” This supports the claim about ____.",
+    "missionPassage": "Rami says a second lunch line shortened the wait in his class. On three Mondays before the change, the average wait was ten minutes. On three Mondays after it, the average was six minutes. Leila says the change made every meal taste better. Her only evidence is a photo of the new line.",
+    "missionTask": "Choose the better-supported claim. Use one fact to defend your choice. Explain what the photo does or does not show.",
+    "lookFor": [
+      "Identifies a claim and relevant evidence.",
+      "Explains why the evidence supports or fails to support the claim.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Selects the stronger claim.",
+      "Explains why the evidence supports it.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Compare and contrast",
+    "hook": "Two Trails to the Lake",
+    "goal": "Compare two texts by looking at the same feature in each.",
+    "rule": "To compare, find what is alike. To contrast, find what is different. Use the same feature, such as time or difficulty, when checking both texts.",
+    "steps": [
+      "Pick one feature to compare.",
+      "Find a detail about it in each text.",
+      "Use both, but, or while to join your ideas."
+    ],
+    "passage": "Cedar Trail: I reached the lake in forty minutes. The path climbed a steep hill. From the top I saw the whole lake below me. I ate my lunch on the shore.\nReed Trail: My walk to the lake took forty minutes too. The path stayed flat beside a stream. I first saw the lake when I stepped out from the trees onto the shore.",
+    "modelClue": "The path stayed flat beside a stream.",
+    "model": "I compare the ground on each trail. Cedar climbs a steep hill. Reed says, “The path stayed flat beside a stream.” The same feature, the shape of the ground, gives me a clear difference.",
+    "practice": [
+      {
+        "q": "Which feature is the same on both walks?",
+        "options": [
+          "The time to reach the lake.",
+          "The height of the paths.",
+          "The first view of the lake."
+        ],
+        "correct": 0,
+        "why": "Both hikers report a forty-minute walk to the lake.",
+        "hint": "Look for a number in each report."
+      },
+      {
+        "q": "Which sentence compares the first views fairly?",
+        "options": [
+          "Cedar has a hill, while Reed takes forty minutes.",
+          "Cedar is better because high views are nice.",
+          "Cedar offers a view from above, while Reed hides the lake until the shore."
+        ],
+        "correct": 2,
+        "why": "Both parts tell when or where the hikers first saw the lake.",
+        "hint": "Keep both halves of the sentence about the first view."
+      }
+    ],
+    "exit": "Compare the walks for a friend. Give one similarity and one difference. Use a detail from each account.",
+    "frame": "Both walks ____. On Cedar Trail ____, while on Reed Trail ____.",
+    "missionPassage": "Nour's review: Our drama club practices for thirty minutes on Tuesdays. We work in pairs. I like trying one line several ways before I share it.\nSami's review: Our choir also meets for thirty minutes on Tuesdays. We sing together most of the time. I listen to the voices around me to stay on the right note.",
+    "missionTask": "Compare the clubs' schedules and how students practice. Use a detail from each review for each feature.",
+    "lookFor": [
+      "Names a similarity and a difference.",
+      "Uses details about the same feature from both texts.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Gives one similarity and one difference.",
+      "Uses a relevant detail from each account.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Reading visual information",
+    "hook": "The Solar Oven Test",
+    "goal": "Use a text and a table together to answer a question.",
+    "rule": "A visual presents information you can see, such as a table or diagram. Read the labels and units first. Use the text to understand what the numbers describe.",
+    "steps": [
+      "Read the headings and units.",
+      "Follow one row across.",
+      "Link the numbers to a detail in the text."
+    ],
+    "passage": "At the science fair, Lina tested two solar ovens. Both ovens sat beside each other in sunlight for twenty minutes. Oven A had a clear lid. Oven B had no lid. Lina measured the air inside each oven. She kept the boxes the same size so she could compare the two lids fairly.",
+    "visual": {
+      "headers": [
+        "Oven",
+        "Start (°C)",
+        "After 20 min (°C)"
+      ],
+      "rows": [
+        [
+          "A",
+          "24",
+          "48"
+        ],
+        [
+          "B",
+          "24",
+          "34"
+        ]
+      ]
+    },
+    "modelClue": "Oven A had a clear lid.",
+    "model": "The text tells me, “Oven A had a clear lid.” I follow row A to the final column: 48°C. Now I know which lid went with this temperature. The table or the sentence alone would leave out one detail.",
+    "practice": [
+      {
+        "q": "How do we know the ovens began at the same temperature?",
+        "options": [
+          "Both boxes were the same size.",
+          "Both rows show 24°C in the start column.",
+          "Both boxes sat in the sun."
+        ],
+        "correct": 1,
+        "why": "The starting temperatures appear in the first number column, and both are 24°C.",
+        "hint": "Check the heading above the first temperature in each row."
+      },
+      {
+        "q": "Which result fits the text and table?",
+        "options": [
+          "The oven without a lid ended at 48°C.",
+          "Both ovens ended at 34°C.",
+          "The oven with a clear lid ended 14°C warmer."
+        ],
+        "correct": 2,
+        "why": "The text identifies oven A as the one with a lid. The final readings differ by 14°C because 48 minus 34 equals 14.",
+        "hint": "Match the lid to its oven letter. Then compare the last two readings."
+      }
+    ],
+    "exit": "Which oven got hotter in this test? Name its lid, give both final temperatures, and explain where you found each detail.",
+    "frame": "Oven ____ had ____. It reached ____, while the other oven reached ____.",
+    "missionPassage": "At the next fair, Nabil tested two wraps around identical cups of warm water. Cup X wore a wool wrap. Cup Y wore a paper wrap. Both cups stood on the same desk for fifteen minutes. He recorded each temperature before and after the wait to see which cup stayed warmer.",
+    "missionVisual": {
+      "headers": [
+        "Cup",
+        "Start (°C)",
+        "After 15 min (°C)"
+      ],
+      "rows": [
+        [
+          "X",
+          "50",
+          "43"
+        ],
+        [
+          "Y",
+          "50",
+          "36"
+        ]
+      ]
+    },
+    "missionTask": "Which wrap kept the water warmer in this test? Name the wrap, use both final temperatures, and explain how the table and passage helped.",
+    "lookFor": [
+      "Reads the correct row, column, and unit.",
+      "Connects the values to a relevant detail from the passage.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Identifies the warmer oven and its lid.",
+      "Combines both temperatures with information from the text.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Comparing accounts",
+    "hook": "When the Pier Reopened",
+    "goal": "Explain how two writers present the same event differently.",
+    "rule": "An account tells about an event. Writers at the same event might have different roles. Their roles affect which details they notice and include.",
+    "steps": [
+      "Name the event both writers describe.",
+      "Notice what each writer pays attention to.",
+      "Link each focus to the writer's role."
+    ],
+    "passage": "In a harbor display, an old photo shows the pier on the day it reopened. Two notes sit beside it.\nBoat owner: I tied my boat to the new post. My daughter carried our first basket of fish across the wide boards.\nPhotographer: I waited across the water until the crowd stepped back. At last, the new boards and the little fishing boat both fit in my picture.",
+    "modelClue": "I waited across the water until the crowd stepped back.",
+    "model": "The photographer says, “I waited across the water until the crowd stepped back.” A clear picture matters to this writer. The boat owner describes carrying fish. The same pier matters for a different reason.",
+    "practice": [
+      {
+        "q": "Which event do both writers describe?",
+        "options": [
+          "The first day of a fishing contest.",
+          "The photographer's first trip by boat.",
+          "The reopening of the pier."
+        ],
+        "correct": 2,
+        "why": "The display introduces both notes as accounts of the day the pier reopened.",
+        "hint": "Read the opening sentence before the two notes."
+      },
+      {
+        "q": "Why does the boat owner mention the wide boards?",
+        "options": [
+          "They helped the family carry fish off the boat.",
+          "They made the crowd hard to photograph.",
+          "They show who built the camera."
+        ],
+        "correct": 0,
+        "why": "The boat owner describes how the family used the new pier for work.",
+        "hint": "Look at what the daughter does in the same sentence."
+      }
+    ],
+    "exit": "How do the writers' roles shape their accounts? Use one detail from each note.",
+    "frame": "As a boat owner, the first writer notices ____. As a photographer, the second notices ____.",
+    "missionPassage": "Two people wrote about opening night at the school play.\nActor: I heard my name and stepped into the light. My hands shook until my partner smiled and spoke her first line.\nStage helper: From behind the curtain, I watched the actor reach the white mark. That was my signal. I switched on the lamp and moved the chair into place.",
+    "missionTask": "Name the shared event. Explain how each person's job shapes the details included. Choose a line from each account.",
+    "lookFor": [
+      "Identifies the shared event and the writers' roles.",
+      "Uses a detail from each account to explain a difference in focus.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Describes how each writer’s role shapes the account.",
+      "Uses one relevant detail from each note.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Poetry and performance",
+    "hook": "One Voice at the Microphone",
+    "goal": "Compare a printed poem with the way a reader performs it.",
+    "rule": "A poet chooses the words and line breaks. A performer chooses speed, pauses, volume, and stress. A change in voice can make one word or feeling stand out.",
+    "steps": [
+      "Read the poem silently.",
+      "Read it aloud using the performance directions.",
+      "Name one voice choice and explain its effect."
+    ],
+    "passage": "Printed poem:\nOne shoe on the stage,\none shoe by the wall.\nI lift my head.\nI speak.\n\nPerformance directions: Read the first two lines softly, with a short pause after each. Stop for two beats after “head.” Say the last line in a louder, steady voice. Try it aloud or tap the pauses.",
+    "modelClue": "I speak.",
+    "model": "On the page, “I speak.” is a short line by itself. I perform it in a louder voice after a long pause. It sounds as if the speaker has worked up the courage to begin.",
+    "practice": [
+      {
+        "q": "Which choice belongs to the performer in these directions?",
+        "options": [
+          "Adding another shoe to the poem.",
+          "Pausing for two beats after “head.”",
+          "Changing the word “stage” to “room.”"
+        ],
+        "correct": 1,
+        "why": "The performer keeps the words and chooses where to pause and how to use the voice.",
+        "hint": "Look for an instruction about timing."
+      },
+      {
+        "q": "What would change if the last line were whispered?",
+        "options": [
+          "The speaker's first word would change.",
+          "The line would move to the beginning.",
+          "The speaker might sound less sure."
+        ],
+        "correct": 2,
+        "why": "The words stay the same. A whisper can make the final moment feel more hesitant.",
+        "hint": "Compare a steady, loud voice with a quiet whisper."
+      }
+    ],
+    "exit": "Choose one line. Describe how it looks on the page and how a voice choice changes the way you understand it.",
+    "frame": "On the page, “____” ____. When I read it ____, the speaker sounds ____.",
+    "missionPassage": "Printed poem:\nFootsteps run across the floor.\nMy hand rests on the door.\nA knock.\nSilence.\n\nPerformance directions: Read the first line quickly. Slow down on the second line. Say “A knock” sharply. Wait for three beats before whispering the final word. Read the lines aloud, or follow the timing with your finger.",
+    "missionTask": "Choose a word or line. Identify one feature of the printed poem and one voice choice. Explain how they shape the feeling of waiting.",
+    "lookFor": [
+      "Identifies a feature of the print and a specific performance choice.",
+      "Uses a line or word to explain an effect on feeling or meaning.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Language & voice",
+    "exitCriteria": [
+      "Identifies a line and describes its printed form.",
+      "Explains how a voice choice changes the meaning.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Word parts",
+    "hook": "The Mixed-Up Word Tiles",
+    "goal": "Read an unfamiliar word by breaking it into meaningful parts.",
+    "rule": "A base carries the main meaning. A prefix comes before the base. A suffix comes after it. Put their meanings together, then check your idea in the sentence.",
+    "steps": [
+      "Find the base you recognize.",
+      "Look for a familiar prefix or suffix.",
+      "Try the meaning in the whole sentence."
+    ],
+    "passage": "At the word table, Jana picked three tiles: re, use, and able. She put them together to make reusable. Then she read the note on a cloth bag: “Our reusable bags are ready for the next trip.” She pictured her family taking the same bag to the market again. Her picture matched the note.",
+    "modelClue": "Our reusable bags are ready for the next trip.",
+    "model": "The base use tells me what happens. Re- means again. The ending -able means able to be. Together, reusable means able to be used again. “Our reusable bags are ready for the next trip.” My meaning fits.",
+    "practice": [
+      {
+        "q": "Which part of reusable gives the idea of again?",
+        "options": [
+          "re-",
+          "use",
+          "-able"
+        ],
+        "correct": 0,
+        "why": "The prefix re- adds the idea of doing something again, as in reread.",
+        "hint": "Look at the beginning of reusable."
+      },
+      {
+        "q": "Which sentence shows someone using a reusable bag?",
+        "options": [
+          "Jana throws the bag away after one trip.",
+          "Jana takes the same bag on her next trip.",
+          "Jana leaves the bag at the shop forever."
+        ],
+        "correct": 1,
+        "why": "Taking the same bag again fits all three parts of reusable.",
+        "hint": "The bag is able to serve the same purpose more than once."
+      }
+    ],
+    "exit": "Explain reusable to a partner. Give the meaning of its parts and quote words from the note that fit your meaning.",
+    "frame": "The parts ____ mean ____. The words “____” fit because ____.",
+    "missionPassage": "The art club set out washable paint for its poster day. A drop landed on Amir's sleeve. He rinsed it in water, and the blue mark disappeared. Beside the sink, Amir found two word tiles. One said wash and the other said able. He put them together to describe the paint.",
+    "missionTask": "Break washable into its base and suffix. Explain its meaning. Quote one detail from Amir's experience to check your answer.",
+    "lookFor": [
+      "Identifies each word part and its meaning.",
+      "Checks the full word's meaning with evidence from the sentence or passage.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Language & voice",
+    "exitCriteria": [
+      "Explains the meaning of the word parts.",
+      "Checks the meaning against the note.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Reading fluently",
+    "hook": "The Library Table Mix-Up",
+    "goal": "Pause in meaningful places, then reread when an idea feels unclear.",
+    "rule": "Fluent readers group words that belong together and use punctuation to guide their voice. They check their understanding and change an early prediction when the words point elsewhere.",
+    "steps": [
+      "Use the title to make a prediction.",
+      "Read in groups of words and pause at punctuation.",
+      "Reread a confusing line and check your prediction."
+    ],
+    "passage": "Title: The Missing Key\nAt the library table, Salma stared at three silver keys. “I have the door keys,” she said, “but I still need the key for this map.” Her friend pointed to a small box in the corner of the paper. Inside it, a blue line meant river and a dot meant village. Salma smiled and followed the blue line.",
+    "modelClue": "the key for this map",
+    "model": "The title made me predict a door key. I pause after “door keys,” then reread “the key for this map.” The box explains the map symbols. I change my prediction because the second key has a different meaning.",
+    "practice": [
+      {
+        "q": "Which reading keeps the words for one idea together? A slash marks a pause.",
+        "options": [
+          "I have the / door keys.",
+          "I / have the door / keys.",
+          "I have the door keys / but I still need the key for this map."
+        ],
+        "correct": 2,
+        "why": "The pause separates two complete ideas. It keeps each description of a key together.",
+        "hint": "Say each choice aloud. Where does one idea end and the next begin?"
+      },
+      {
+        "q": "Which detail helps explain the map key?",
+        "options": [
+          "A blue line meant river.",
+          "The table was in a library.",
+          "There were three silver keys."
+        ],
+        "correct": 0,
+        "why": "The example shows how the box gives a symbol its meaning.",
+        "hint": "Find the line that explains something printed on the map."
+      }
+    ],
+    "exit": "Write one sentence from the story with a slash where you would pause. Explain which words helped you check the meaning of key.",
+    "frame": "I would read “____ / ____.” I checked the meaning by rereading ____.",
+    "missionPassage": "Title: The Last Note\nEli expected a letter from his cousin. On the music stand, he found a page with one note circled. “Hold this sound,” his teacher said, “until I lower my hand.” Eli followed the mark and played. When his teacher smiled, he knew the last note had sounded long enough.",
+    "missionTask": "Use the title to make a prediction. Mark one sensible pause in the teacher's words with a slash. Quote the clue that confirms or changes your prediction about note.",
+    "lookFor": [
+      "Places a pause between meaningful groups of words.",
+      "Explains how rereading a clue confirms or changes a prediction.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Places a pause at a sensible phrase boundary.",
+      "Uses context to check the meaning of “key.”",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Making predictions",
+    "hook": "Clouds Before the Broadcast",
+    "goal": "Use clues to predict what will happen and revise your idea as you read.",
+    "rule": "A prediction is a sensible idea about what might happen next. Start with a clue. Keep reading. New evidence might support your idea or give you a reason to change it.",
+    "steps": [
+      "Stop and name a clue.",
+      "Predict what might happen because of it.",
+      "Check the next part and revise if needed."
+    ],
+    "passage": "Part 1: Two minutes before the school weather broadcast, dark clouds filled the sky. A cold drop hit Nour's hand. The outdoor microphone had no cover.\nPart 2: Nour expected the team to move inside. Then Jad rolled a clear roof over the desk. Rain tapped the roof. Beneath it, Nour lifted the dry microphone and began her report.",
+    "modelClue": "The outdoor microphone had no cover.",
+    "model": "I stop at the end of Part 1. “The outdoor microphone had no cover.” With rain coming, I predict the team will move inside to protect it. Later, the roof changes my prediction. They stay outside under shelter.",
+    "practice": [
+      {
+        "q": "Which prediction fits Part 1 before you read Part 2?",
+        "options": [
+          "Nour might protect the microphone from rain.",
+          "Nour will put on a show about flowers.",
+          "Jad will report a heat wave."
+        ],
+        "correct": 0,
+        "why": "The drop of rain and the uncovered microphone give a reason to expect someone to protect it.",
+        "hint": "Use the weather clues and think about the microphone."
+      },
+      {
+        "q": "Which new detail changes Nour's prediction?",
+        "options": [
+          "The sky is dark.",
+          "The team has a broadcast.",
+          "Jad moves a clear roof over the desk."
+        ],
+        "correct": 2,
+        "why": "The roof lets the team keep the microphone dry outdoors.",
+        "hint": "Look in Part 2 for a change to the team's shelter."
+      }
+    ],
+    "exit": "Give one sensible prediction after Part 1. Quote a clue for it. Explain whether Part 2 supports or changes your prediction.",
+    "frame": "After “____,” I predicted ____. Later, ____ supported or changed my idea because ____.",
+    "missionPassage": "Part 1: The class reached the library for a puppet show. The front door was closed. A sign said the wet floor needed time to dry.\nPart 2: Before the children turned back, the librarian opened a side gate. Rows of chairs faced a puppet stage in the garden. The puppets were ready behind a cloth screen.",
+    "missionTask": "Pause after Part 1 and write a prediction with one clue. Read Part 2. Name the new clue and explain how it changes or supports your prediction.",
+    "lookFor": [
+      "Makes a sensible prediction based on a specific clue.",
+      "Uses later evidence to explain a confirmed or revised prediction.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Uses a clue to predict an outcome.",
+      "Checks the prediction against Part 2.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Comparing genres",
+    "hook": "A Boat at Dawn",
+    "goal": "Compare how a poem and a story develop the same theme.",
+    "rule": "A genre is a kind of text. Stories often develop a theme through a character's choices. Poems might use repeated words, line breaks, sounds, or images to develop the same idea.",
+    "steps": [
+      "Find an idea the two texts share.",
+      "Notice one choice the story writer makes.",
+      "Find one different way the poem shows the idea."
+    ],
+    "passage": "Story: At dawn, Mira pushed her homemade boat off the harbor wall. One oar slipped. She caught it and tried a shorter stroke. By the fifth try she was rowing toward the red buoy.\nPoem:\nOne small stroke,\nthen one stroke more.\nThe harbor wall\nslips far behind.\nOne small stroke,\nand morning opens wide.",
+    "modelClue": "One small stroke,",
+    "model": "The poem repeats “One small stroke,” so I hear the effort again. The story shows Mira trying a different stroke after a mistake. Both show how small efforts help someone make progress.",
+    "practice": [
+      {
+        "q": "Which theme fits both texts?",
+        "options": [
+          "Every boat needs two people.",
+          "Small, repeated efforts lead to progress.",
+          "The best time to row is always noon."
+        ],
+        "correct": 1,
+        "why": "Mira reaches the buoy through repeated tries. In the poem, repeated strokes carry the rower away from the wall.",
+        "hint": "What do the story's fifth try and the poem's repeated strokes suggest?"
+      },
+      {
+        "q": "How does the poem show repeated effort?",
+        "options": [
+          "It numbers five attempts in a list.",
+          "It explains how to make an oar.",
+          "It returns to the same words in short lines."
+        ],
+        "correct": 2,
+        "why": "The return of “One small stroke” gives the poem the feel of repeated rowing.",
+        "hint": "Look for a line appearing twice."
+      }
+    ],
+    "exit": "State the shared theme. Use one story action and one feature of the poem to show how the writers develop it differently.",
+    "frame": "Both texts suggest ____. The story shows this when ____. The poem uses ____ to show it.",
+    "missionPassage": "Story: Before the concert, Rayan lost his place in the music. Beside him, Noor tapped the beat on her knee. He found the next line, and the two voices finished together.\nPoem:\nMy voice slips.\nYour fingers tap.\nTap, tap.\nA path of sound\nleads me back.",
+    "missionTask": "Find a shared theme about help. Compare one character action in the story with a sound or image in the poem. Explain how each supports the theme.",
+    "lookFor": [
+      "Identifies a theme supported by both texts.",
+      "Explains how a story choice and a poetry feature develop the theme.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Story skills",
+    "exitCriteria": [
+      "States a theme shared by the texts.",
+      "Compares a story action with a feature of the poem.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Using text features",
+    "hook": "The Archive Guide",
+    "goal": "Choose a text feature to locate information and understand it.",
+    "rule": "Text features help you find or understand information. A contents list points to sections. A heading names a section. A glossary explains words. A caption explains a picture.",
+    "steps": [
+      "Name the information you need.",
+      "Choose the feature suited to your question.",
+      "Use its words to give a specific answer."
+    ],
+    "passage": "Yara opened the harbor archive guide.\nContents: Old Nets, page 4. Signal Flags, page 8.\nHeading on page 8: Flags at the Harbor Entrance.\nCaption below a photo: A square flag hangs from the signal pole near the stone steps.\nGlossary: Signal, a sign or action used to send a message.\nYara needed to find the right section before she could label the photo.",
+    "modelClue": "Signal Flags, page 8.",
+    "model": "I want the page about flags. I check the contents and find “Signal Flags, page 8.” Once I reach the page, the heading tells me which flags the section describes.",
+    "practice": [
+      {
+        "q": "Where should Yara look for the guide's meaning of signal?",
+        "options": [
+          "In the glossary.",
+          "In the page number.",
+          "In the photo caption."
+        ],
+        "correct": 0,
+        "why": "The glossary gives a short meaning for the word signal.",
+        "hint": "Find the feature listing a word and its meaning."
+      },
+      {
+        "q": "Which detail comes from the caption?",
+        "options": [
+          "The old nets are on page 4.",
+          "The signal pole is near the stone steps.",
+          "A signal sends a message."
+        ],
+        "correct": 1,
+        "why": "The words beneath the photo tell where the pictured pole stands.",
+        "hint": "Read the line beginning “Caption below a photo.”"
+      }
+    ],
+    "exit": "Yara needs the page about old nets and the location of the signal pole. Name the feature and the answer for each question.",
+    "frame": "For the page, I used ____ and found ____. For the location, I used ____ and found ____.",
+    "missionPassage": "Read this page from a tree guide.\nContents: Roots, page 3. Seeds, page 9.\nHeading on page 9: Seeds on the Move.\nCaption beside a drawing: A pale wing carries a maple seed in the wind.\nGlossary: Scatter, to spread things across an area.\nA student wants to explain the drawing and find the meaning of scatter.",
+    "missionTask": "Which page should the student visit? Use the contents, caption, and glossary to explain the page choice, how the maple seed travels, and what scatter means.",
+    "lookFor": [
+      "Chooses a feature that fits each question.",
+      "Locates and uses the exact information supplied by the feature.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Informational texts",
+    "exitCriteria": [
+      "Uses a text feature to locate the page about nets.",
+      "Uses the correct feature to locate the signal pole.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Sustained reading",
+    "hook": "The Kite Above the Terraces",
+    "goal": "Keep track of important ideas across a longer text and connect its parts.",
+    "rule": "Sustained reading means staying with a longer text. Read one section at a time. Pause to name its main event or idea. Then connect it to what comes next.",
+    "steps": [
+      "Read to a natural stopping point.",
+      "Say the main idea of that part in a few words.",
+      "Keep reading and connect the new part to the first."
+    ],
+    "passage": "Part 1: A patch in the sail\nOn a Saturday in Lebanon's Bekaa Valley, Dima found a folded kite behind her grandfather's workbench. Its red paper was torn, but the thin wooden frame held its shape. Across one corner ran three neat black stitches.\n“Did you sew those?” Dima asked.\n“Your mother did, when she was about your age,” Grandfather said. He set a sheet of new red paper beside the kite. Dima reached for it. A new sail would take only a few minutes. Then she touched the black thread. If she replaced the whole sail, the stitches would go into the bin with the torn paper. She folded the new sheet in half and reached for the scissors.\n\nPart 2: The first flight\nAfter lunch, Dima carried the kite to a field above the stone terraces. A small patch covered the tear. The three old stitches showed beside it. Grandfather held the string while she lifted the frame into the wind. It rose to her shoulder, swung sharply left, and fell in the grass.\nDima looked along the bottom edge. Her patch had made the left side heavier. From the paper left on the bench, she cut a narrow strip. She tied it near the opposite corner, then tested the kite again. This time it climbed high enough to clear the terrace wall.\nWhen her mother arrived, she looked up at the small red shape. “It still has my stitches,” she said. Dima passed her the string.",
+    "miniGlossary": [
+      "Frame: the supporting shape of an object.",
+      "Terraces: level steps cut into a hillside.",
+      "Opposite: on the other side."
+    ],
+    "modelClue": "Then she touched the black thread.",
+    "model": "At the end of Part 1 I pause. “Then she touched the black thread.” I sum up: Dima wants to save her mother's work. Part 2 shows her patch creates a new problem. Remembering why she kept the old sail helps me understand why the final flight matters.",
+    "practice": [
+      {
+        "q": "Which short summary is most useful to carry from Part 1 into Part 2?",
+        "options": [
+          "The workbench had a pair of scissors.",
+          "Grandfather likes the color red.",
+          "Dima needs to repair a kite while keeping her mother's stitches."
+        ],
+        "correct": 2,
+        "why": "This summary keeps the problem and Dima's reason for her choice. Both matter in Part 2.",
+        "hint": "Keep the main problem and the reason the old sail matters."
+      },
+      {
+        "q": "How does Dima's choice in Part 1 lead to a new problem in Part 2?",
+        "options": [
+          "Her patch leaves the kite heavier on one side.",
+          "Her scissors cut through the whole frame.",
+          "Her mother takes the kite before it flies."
+        ],
+        "correct": 0,
+        "why": "Dima saves the old sail with a patch. Its extra weight makes the kite swing left.",
+        "hint": "Compare what Dima adds to the sail with what happens on the first flight."
+      }
+    ],
+    "exit": "Give one short summary for each part. Explain how Dima's first choice leads to her second repair. Use a detail from each part.",
+    "frame": "In Part 1, ____. In Part 2, ____. The first choice led to ____ because ____.",
+    "missionPassage": "Part 1: Where rain goes\nLook at a schoolyard after a shower. Rain lands on the roof, runs into a gutter, and pours from a pipe. If the pipe ends above a paved path, the water often forms a puddle or rushes toward the street. The hard surface leaves little room for water to sink into the ground. A school planning a rain garden starts by watching this route. The garden needs to sit where water will reach it.\n\nPart 2: How a rain garden works\nA rain garden is a shallow planted area. Rain from the pipe flows into it along a short channel. The lower ground holds the water for a while. As the water slowly sinks into the soil, the surface clears. Plants take up some of the water through their roots.\nThe work continues after planting. A caretaker checks the channel after storms. Leaves might block the entrance and turn the water back onto the path. A patch of bare soil might show where water rushed too fast. These observations help the caretaker decide what needs attention. The same careful watching used to pick the site also helps keep the garden working.",
+    "missionTask": "Write a one-sentence summary for each part. Then explain how observing moving water helps both before and after planting. Use one specific detail from each part.",
+    "lookFor": [
+      "Gives an accurate main event or main idea for each part.",
+      "Connects the parts and supports the connection with a detail from each.",
+      "Communicates the answer clearly enough to follow."
+    ],
+    "category": "Reading strategies",
+    "exitCriteria": [
+      "Summarizes both parts in their own words.",
+      "Links the two repairs with evidence from both parts.",
+      "Communicates the answer clearly enough to follow."
+    ]
+  }
+]
