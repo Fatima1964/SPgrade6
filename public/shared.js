@@ -43,6 +43,10 @@ function header(active='library', homepage=false){
 }
 const footer=()=>`<footer><a class="footbrand" href="#home">${bi('book',19)} Plotlight</a><span>Grade 6 Reading Studio</span><a href="#library">Lesson library</a></footer>`;
 function signIn(role,returnTo=''){
+ if(state.auth.classroomReady===false){
+  modal('Classroom setup in progress', '<p>Your teacher is connecting the classroom. The featured reading lesson is available to preview now.</p><button class="btn primary" data-a="close">Close</button>');
+  return;
+ }
  const teacher=role==='teacher',setup=teacher&&state.auth.initialized===false;
  const setupEnabled=state.auth.setup;
  if(setup&&!setupEnabled){modal('Teacher setup',`<p>Add a private <strong>TEACHER_SETUP_CODE</strong> in your Netlify project’s environment variables. Use at least 12 characters. Deploy the site, then open Teacher sign in.</p><button class="btn primary" data-a="close">Close</button>`);return}

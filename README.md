@@ -5,10 +5,10 @@ A Grade 6 English reading site for students who benefit from short passages, exp
 ## Deploy from GitHub to Netlify
 
 1. In Netlify, import the GitHub repository `Fatima1964/SPgrade6`. Select the `main` branch. The included `netlify.toml` supplies the build command (`npm run build`), publish directory (`dist`), Node version, and Functions directory.
-2. In the project environment variables, add `TEACHER_SETUP_CODE` for the Functions runtime. Pick a private phrase of at least 12 characters. Add it before deployment, or redeploy after adding it.
-3. Deploy using a Netlify account with Netlify Database available. The project uses managed PostgreSQL and the included schema migration. Netlify Database requires a credit-based plan. [Netlify Database](https://docs.netlify.com/build/data-and-storage/netlify-database/)
-4. Open the deployed site and choose **Teacher sign in**. On first use, enter the setup code and choose your own display name, username, and teacher passcode. Only one teacher account can claim the classroom. Keep the setup code out of GitHub.
-5. Open **Class roster**, then **Add student**. Assign a username and passcode to each learner. Share the site URL and each learner’s own sign-in details with them. Students do not need email accounts. The teacher can change usernames and passcodes without losing past work.
+2. Create or choose a dedicated PostgreSQL database. In its SQL editor, run [the initial classroom schema](database/schema.sql) once on an empty database. If the four classroom tables already exist from this project, keep them. Copy the provider’s TLS-enabled, pooled connection string.
+3. In Netlify project environment variables, add `DATABASE_URL` (the connection string) and `TEACHER_SETUP_CODE` (a private phrase of at least 12 characters) for the production Functions runtime. Keep these values out of GitHub. Use a separate database for a development deployment.
+4. Deploy the project. The normal build publishes the lesson library without requesting a Netlify-managed database. Classroom sign-in becomes available when the database connection is configured.
+5. Open **Teacher sign in**, enter the setup code, and choose your display name, username, and teacher passcode. In **Class roster**, choose **Add student**. Give each learner their own username and passcode. Editing those sign-in details preserves the student's past work.
 
 ## Classroom routine
 
@@ -31,7 +31,7 @@ This is a scaffolded Grade 6 English sequence informed by Grade 6 Common Core re
 
 Use Node.js 22.13 or later. Run `npm ci`, `npm test`, then `npm run build`. The static output in `dist` includes the catalog and the first sample lesson. All remaining lesson content, mission authorization, and records are served by the function at `/api/studio`. Standard static-only hosting does not provide classroom sign-in.
 
-For a local full-stack preview use Netlify CLI, set the setup code in an untracked local environment file, run `netlify dev`, and apply the local migration with `netlify database migrations apply`. [Local development](https://docs.netlify.com/build/data-and-storage/netlify-database/local-development/)
+For local full-stack development, initialize a separate PostgreSQL database with `database/schema.sql`, put its connection string and a teacher setup phrase in an untracked `.env`, then run `netlify dev`. The test suite uses in-memory SQLite and requires no hosting credentials.
 
 The source text and artwork are course materials. Student records, passcodes, and feedback live in the deployment database. Sessions use HTTP-only cookies. Changing a username or passcode invalidates previous sessions for that account. Conditional updates keep simultaneous reviews from overwriting one another.
 

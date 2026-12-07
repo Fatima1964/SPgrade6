@@ -4,7 +4,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {readFile} from 'node:fs/promises';
 import {handle} from '../server/classroom.mjs';
 test('review, revision, feedback, account edits and per-student mission gates',async()=>{
- const sql=await readFile(new URL('../netlify/database/migrations/20261207140000_reading_studio.sql',import.meta.url),'utf8');
+ const sql=await readFile(new URL('../database/schema.sql',import.meta.url),'utf8');
  const db=new DatabaseSync(':memory:');db.exec(sql);
  const query=async(s,p=[])=>db.prepare(s).all(...p);
  const setupCode=crypto.randomUUID(), cre=()=>crypto.randomUUID();
