@@ -73,3 +73,17 @@ test('all 28 lesson decks contain working practice, a separate mission, and mark
   assert.equal(img.toString('ascii',8,12),'WEBP');
  }
 });
+
+test('Story elements has eight explanations and a quiz immediately after its exit ticket',async()=>{
+ const {getExpansion,slideCount,exitIndex}=await import('../public/lesson-expansions.js');
+ const story=getExpansion(1);
+ assert.equal(story.explanations.length,8);
+ assert.equal(story.quiz.questions.length,4);
+ assert.equal(slideCount(1),15);
+ assert.equal(exitIndex(1),13);
+ for(const item of story.explanations) {
+  assert.ok(item.idea && item.example && item.ask && item.answer);
+  if(item.scene) assert.ok((await readFile(new URL('../public/art/lighthouse-'+item.scene+'.jpg',import.meta.url))).length);
+ }
+ for(const id of [2,28]) {assert.equal(slideCount(id),6);assert.equal(exitIndex(id),5);}
+});

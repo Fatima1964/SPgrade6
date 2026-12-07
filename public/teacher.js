@@ -1,3 +1,4 @@
+import {slideCount} from './lesson-expansions.js';
 import {root,state,esc,art,bi,api,modal,close,flash,header,footer,paragraphs,visual,labels,checklist,reload} from './shared.js';
 let users=[],work=[],tab='reviews',scope='waiting';
 const lesson=id=>state.catalog.find(d=>d.id===Number(id));
@@ -21,7 +22,7 @@ function downloadButton(id='') {
 }
 function downloadsPage() {
   const options=state.catalog.map(d=>`<option value="${d.id}">${String(d.id).padStart(2,'0')}. ${esc(d.title)}</option>`).join('');
-  root.innerHTML=header('teacher')+`<main class="container inner-page"><a class="backlink" href="#teacher">${bi('back',15)} Teacher space</a><div class="eyeline"><i></i> Teacher workspace</div><h1>Lesson downloads</h1><div class="panel download-panel"><label for="download-lesson">Choose a reading lesson</label><select id="download-lesson">${options}</select><p>Each PowerPoint includes six editable slides with the passage, two practice activities, and an exit ticket. Find the answer keys and assessment checklist in the speaker notes.</p>${downloadButton()}</div></main>`+footer();
+  root.innerHTML=header('teacher')+`<main class="container inner-page"><a class="backlink" href="#teacher">${bi('back',15)} Teacher space</a><div class="eyeline"><i></i> Teacher workspace</div><h1>Lesson downloads</h1><div class="panel download-panel"><label for="download-lesson">Choose a reading lesson</label><select id="download-lesson">${options}</select><p>Each PowerPoint includes the full lesson, two practice activities, and an exit ticket. Story elements also includes a final quiz. Find the answer keys and assessment checklist in the speaker notes.</p>${downloadButton()}</div></main>`+footer();
 }
 async function downloadLesson(el) {
   const id=Number(el.dataset.id||document.getElementById('download-lesson')?.value);
@@ -33,7 +34,7 @@ async function downloadLesson(el) {
     if(view!==state.view)return;
     const file=await exporter.preparePowerPoint(d,art(id));
     if(view!==state.view){URL.revokeObjectURL(file.url);return;}
-    modal('PowerPoint ready',`<p>${esc(d.title)} · 6 slides</p><a class="btn primary" id="save-powerpoint" href="${esc(file.url)}" download="${esc(file.name)}">${bi('download',16)}Save PowerPoint</a>`);
+    modal('PowerPoint ready',`<p>${esc(d.title)} · ${slideCount(d.id)} slides</p><a class="btn primary" id="save-powerpoint" href="${esc(file.url)}" download="${esc(file.name)}">${bi('download',16)}Save PowerPoint</a>`);
     const link=document.getElementById('save-powerpoint');
     link.closest('dialog').addEventListener('close',()=>setTimeout(()=>URL.revokeObjectURL(file.url),60000),{once:true});
     link.click();
