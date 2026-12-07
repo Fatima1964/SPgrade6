@@ -9,3 +9,5 @@ dialog{border:1px solid var(--line);border-radius:19px;width:min(480px,calc(100v
   height: auto;
   flex-shrink: 0;
 }
+
+.download-panel{max-width:43rem;padding:1.6rem}.download-panel label{display:block;margin-bottom:.5rem;font-weight:700}.download-panel p{line-height:1.6;margin:1rem 0 1.3rem}.deck-tools{flex-wrap:wrap}.teacher-tabs a.filter{text-decoration:none}

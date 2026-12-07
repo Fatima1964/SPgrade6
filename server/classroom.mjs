@@ -69,6 +69,11 @@ export async function handle(req, q, settings = {}) {
         const initialized = !!(await q('SELECT id FROM accounts WHERE id=?', ['teacher']))[0];
         return reply({ user: safeAccount(user) || null, initialized, owner: !!settings.owner, setup: !!settings.owner || (settings.setupCode?.length >= 12) });
       }
+      if (action === 'exportLesson') {
+        teacher();
+        const d = deck(url.searchParams.get('id'));
+        return reply({ ...normalLesson(d), exitCriteria: d.exitCriteria });
+      }
       if (action === 'lesson') {
         const d = deck(url.searchParams.get('id'));
         need(user || d.id === 1, 401, 'Sign in to open this lesson.');

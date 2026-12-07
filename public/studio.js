@@ -1,5 +1,5 @@
 import {root,dialog,state,categories,catStyle,art,esc,bi,badge,labels,visual,paragraphs,api,getWork,reload,modal,close,flash,errorForm,clearSpeech,read,route,header,footer,signIn,studentFeedback} from './shared.js';
-import {teacherPage,teacherClick,teacherSubmit} from './teacher.js';
+import {teacherPage,teacherClick,teacherSubmit,downloadsPage,downloadButton} from './teacher.js';
 const sectionNames=['Meet the skill','Read the text','Worked example','Practice 1','Practice 2','Exit ticket'];
 const markId=id=>`${state.user?.id||'preview'}:${id}`;
 const drafts=new Map();
@@ -29,7 +29,7 @@ async function openDeck(id,step=0){
  const w=getWork(id);if(w)state.attempts[key]=[...w.practice];
  renderSlide();
 }
-function slideTools(d){return `<div class="deck-tools"><button class="btn line small" data-a="read">${bi('volume',16)}Read aloud</button><button class="icon bordered" data-a="expand" aria-label="Full screen">${bi('expand',16)}</button></div>`;}
+function slideTools(d){return `<div class="deck-tools">${state.user?.role==='teacher'?downloadButton(d.id):''}<button class="btn line small" data-a="read">${bi('volume',16)}Read aloud</button><button class="icon bordered" data-a="expand" aria-label="Full screen">${bi('expand',16)}</button></div>`;}
 function renderSlide(){
  clearSpeech();const d=state.lesson,s=state.slide,key=markId(d.id),w=getWork(d.id),picks=state.attempts[key];
  const readText=`<details class="passage-ref"${s===3||s===4?' open':''}><summary>Read the passage again</summary>${paragraphs(d.passage)}${visual(d.visual)}</details>`;
@@ -67,8 +67,8 @@ async function render(){
  if(parts[0]==='deck'){await openDeck(+parts[1],Math.max(0,Math.min(5,Number(parts[2])||0)));return}
  window.scrollTo(0,0);
  if(parts[0]==='teacher'){
- if(state.user?.role==='teacher'){await teacherPage();return}
- home();signIn('teacher','teacher');return
+ if(state.user?.role==='teacher'){if(parts[1]==='downloads')downloadsPage();else await teacherPage();return}
+ home();signIn('teacher',parts[1]==='downloads'?'teacher/downloads':'teacher');return
  }
  if(parts[0]==='missions'){await missions();return}
  home(parts[0]==='library');
@@ -107,7 +107,7 @@ document.addEventListener('submit',async e=>{
  switch(form.dataset.f){
  case 'signin':{
  const role=form.dataset.role, next=form.dataset.return;
- await api(form.dataset.setup==='true'?'setup':'login',{...data,role});await reload();close();route(role==='teacher'?'teacher':next||'library');break;}
+ await api(form.dataset.setup==='true'?'setup':'login',{...data,role});await reload();close();route(role==='teacher'?(next==='teacher/downloads'?next:'teacher'):next||'library');break;}
  case 'exit':{const d=state.lesson;await api('exit',{lesson:d.id,answer:data.answer,practice:state.attempts[markId(d.id)],version:getWork(d.id)?.version||0});drafts.delete(markId(d.id));await reload();renderSlide();flash('Exit ticket sent to your teacher.');break;}
  case 'mission':{const id=+form.dataset.id;await api('submitMission',{lesson:id,answer:data.answer,version:getWork(id).version});drafts.delete(markId(id)+':mission');await reload();close();route('missions');flash('Mission sent for review.');break;}
  default:await teacherSubmit(form,data);

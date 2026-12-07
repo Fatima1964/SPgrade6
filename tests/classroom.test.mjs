@@ -22,6 +22,16 @@ test('review, revision, feedback, account edits and per-student mission gates',a
  assert.equal((await call('saveAccount',{username:'reader1',passcode:studentPass,name:'duplicate'},tc)).status,409);
  const a=await call('login',{username:'reader1',passcode:studentPass,role:'student'}),c=a.cookie, id=a.body.user.id;
  const c2=(await call('login',{username:'reader2',passcode:otherPass,role:'student'})).cookie;
+ const download=(cookie,id=1)=>call({action:'exportLesson',id},undefined,cookie);
+ assert.equal((await download()).status,403);
+ assert.equal((await download(c)).status,403);
+ assert.equal((await download(tc,99)).status,404);
+ const exported=await download(tc,20);
+ assert.equal(exported.status,200);
+ assert.equal(exported.body.practice.length,2);
+ assert.equal(exported.body.exitCriteria.length,3);
+ assert.ok(exported.body.visual);
+ assert.equal(exported.body.missionPassage,undefined);
  const mission=(cookie,id=1)=>call({action:'mission',id},undefined,cookie);
  assert.equal((await mission(c)).status,403);assert.equal((await call('roster',undefined,c)).status,403);
  assert.equal((await call({action:'lesson',id:2})).status,401);

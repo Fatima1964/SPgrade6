@@ -1,4 +1,5 @@
 const paths={
+ download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',
  book:'<path d="M3 4.5c3.6-.8 6.5.2 9 2.2 2.5-2 5.4-3 9-2.2v14.3c-3.8-.5-6.5.2-9 2.2-2.5-2-5.2-2.7-9-2.2z"/><path d="M12 7v14"/>',
  stack:'<rect x="6" y="3" width="15" height="13" rx="2"/><path d="M3 8v11a2 2 0 0 0 2 2h13"/>',
  compass:'<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/>',

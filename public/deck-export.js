@@ -1,0 +1,146 @@
+
+const ink = '252137', purple = '57428C', muted = '595569', paper = 'FEFCF8';
+const width = 13.333333, height = 7.5;
+const letters = ['A', 'B', 'C'];
+
+function buildDeck(PowerPoint, lesson, images) {
+  const ppt = new PowerPoint();
+  ppt.layout = 'LAYOUT_WIDE';
+  ppt.author = 'Rawafid School';
+  ppt.subject = 'Grade 6 Reading Studio';
+  ppt.title = `${lesson.title} | Plotlight`;
+  ppt.theme = { headFontFace: 'Arial', bodyFontFace: 'Arial', lang: 'en-US' };
+  const id = String(lesson.id).padStart(2, '0');
+
+  function box(s, x, y, w, h, fill) {
+    s.addShape(ppt.ShapeType.rect, { x, y, w, h, rectRadius: 0, line: {transparency: 100}, fill: {color: fill} });
+  }
+  function text(s, value, x, y, w, h, size, opt = {}) {
+    s.addText(value, { x, y, w, h, fontFace:'Arial', fontSize:size, color:ink, margin:0,
+      valign:'mid', breakLine:false, paraSpaceAfter:0, paraSpaceBefore:0, ...opt });
+  }
+  function label(s, value, x, y, w) {
+    text(s, value, x,y,w,0.32,15,{bold:true,color:purple});
+  }
+  function page(n, stage) {
+    const s = ppt.addSlide();
+    s.background = { color:paper };
+    label(s, stage, 0.7,0.44,11.9);
+    box(s,0.7,6.92,11.93,0.015,'DCD6E2');
+    text(s,`Rawafid School  /  Grade 6  /  ${lesson.title}`,0.7,7.01,10.5,0.22,10,{color:muted});
+    text(s,`${n} / 6`,11.68,7.01,0.95,0.22,10,{align:'right',color:muted});
+    return s;
+  }
+  function image(s, data, x, y, w, h, altText) {
+    s.addImage({data, x,y,w,h,altText});
+  }
+
+  const cover = ppt.addSlide();
+  cover.background = {color:ink};
+  image(cover,images.poster,8,0,width-8,height,lesson.hook);
+  image(cover,images.logo,0.65,0.38,0.64,0.64,'Rawafid School');
+  text(cover,`Plotlight   /   Grade 6   /   Lesson ${id}`,1.47,0.47,6.08,0.4,15,{bold:true,color:'F4D99B'});
+  text(cover,lesson.title,0.7,1.16,6.98,0.92,35,{bold:true,color:'FFFFFF'});
+  text(cover,lesson.goal,0.7,2.15,6.93,1.04,23,{bold:true,color:'FFFFFF'});
+  text(cover,lesson.rule,0.7,3.28,6.90,1.29,19,{color:'E8E3F4'});
+  lesson.steps.forEach((step,i)=>{
+    const y=4.73+i*0.74;
+    text(cover,String(i+1).padStart(2,'0'),0.7,y,0.5,0.57,16,{bold:true,color:'F4D99B'});
+    text(cover,step,1.29,y,6.19,0.57,17,{color:'FFFFFF'});
+  });
+  cover.addNotes([lesson.goal,lesson.rule,...lesson.steps]);
+
+  const reading = page(2,'Reading passage');
+  text(reading,lesson.hook,0.7,0.97,11.95,0.78,34,{bold:true});
+  if (lesson.miniGlossary && lesson.passage.includes('\n\nPart 2:')) {
+    const parts = lesson.passage.split(/\n\n(?=Part 2:)/);
+    parts.forEach((part,i)=>{
+      const [heading,...lines]=part.split('\n');
+      const x=0.7+i*6.15;
+      label(reading,heading,x,1.94,5.75);
+      text(reading,lines.join('\n'),x,2.38,5.76,4.24,16,{valign:'top'});
+    });
+  } else if (lesson.visual) {
+    text(reading,lesson.passage,0.7,1.96,11.75,2.15,24,{valign:'top'});
+    const v=lesson.visual;
+    const header=v.headers.map(value=>({text:value,options:{bold:true,color:'FFFFFF',fill:{color:purple}}}));
+    reading.addTable([header,...v.rows],{x:0.7,y:4.21,w:11.89,h:2.16,autoPage:false,
+      fontFace:'Arial',fontSize:20,color:ink,fill:{color:'F0EDF5'},border:{type:'solid',pt:1,color:'FFFFFF'},
+      margin:0.1,valign:'middle',align:'center'});
+  } else {
+    text(reading,lesson.passage,0.7,2.03,11.79,4.65,lesson.passage.split('\n').length>4?23:27,{valign:'top'});
+  }
+  reading.addNotes([lesson.passage,...(lesson.miniGlossary||[])]);
+
+  const model=page(3,'Worked example');
+  text(model,'Look at this clue',0.7,0.96,12,0.75,34,{bold:true});
+  box(model,0.7,1.95,11.92,1.19,'ECE6F4');
+  box(model,0.7,1.95,0.075,1.19,purple);
+  text(model,`“${lesson.modelClue}”`,1.02,2.00,11.20,1.07,25,{bold:true,color:purple});
+  label(model,'Think like a reader',0.7,3.45,11.5);
+  text(model,lesson.model,0.7,3.97,11.75,lesson.miniGlossary?1.56:2.4,24,{valign:'top'});
+  if (lesson.miniGlossary) {
+    label(model,'Word help',0.7,5.70,11.8);
+    text(model,lesson.miniGlossary.join('   •   '),0.7,6.06,11.8,0.64,15);
+  }
+  model.addNotes([lesson.modelClue,lesson.model,...(lesson.miniGlossary||[])]);
+
+  lesson.practice.forEach((item,i)=>{
+    const s=page(4+i,`Guided practice  /  ${i+1} of ${lesson.practice.length}`);
+    text(s,item.q,0.7,1.06,11.8,1.38,30,{bold:true});
+    item.options.forEach((option,j)=>{
+      const y=2.69+j*1.16;
+      box(s,0.7,y,11.91,0.98,'F1EDF6');
+      text(s,letters[j],0.94,y+0.04,0.58,0.90,22,{color:purple,bold:true,align:'center'});
+      text(s,option,1.76,y+0.06,10.42,0.86,22);
+    });
+    text(s,'Use the passage on slide 2 to explain your choice.',0.72,6.32,11.7,0.35,16,{color:muted});
+    s.addNotes([`Answer: ${letters[item.correct]}. ${item.options[item.correct]}`,`Why: ${item.why}`,`Hint: ${item.hint}`]);
+  });
+  const exit=page(6,'Exit ticket');
+  text(exit,'Your turn to write',0.7,1.04,12,0.87,34,{bold:true});
+  text(exit,lesson.exit,0.7,2.15,11.74,1.51,27,{valign:'top'});
+  box(exit,0.7,4,11.92,2.01,'F4EAD6');
+  text(exit,'Sentence starter',1.04,4.25,11.1,0.4,17,{bold:true,color:'805619'});
+  text(exit,lesson.frame,1.04,4.82,11.12,0.95,23);
+  exit.addNotes(['Assessment checklist',...lesson.exitCriteria.map((value,i)=>`${i+1}. ${value}`)]);
+  return ppt;
+}
+
+function deckFilename(lesson) {
+  const slug=lesson.title.normalize('NFKD').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'');
+  return `Plotlight-Grade-6-${String(lesson.id).padStart(2,'0')}-${slug}.pptx`;
+}
+
+let scriptPromise;
+function loadPowerPoint() {
+  if (!scriptPromise) {
+    scriptPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='/vendor/pptxgen.bundle.js';
+      script.onload=()=> typeof PptxGenJS === 'function' ? resolve(PptxGenJS) : reject(new Error('PowerPoint tools did not load. Please try again.'));
+      script.onerror=()=>reject(new Error('PowerPoint tools did not load. Check your connection and try again.'));
+      document.head.append(script);
+    }).catch(error=>{ scriptPromise=undefined; throw error; });
+  }
+  return scriptPromise;
+}
+async function embeddedImage(path, poster=false) {
+  const img=new Image();
+  img.src=path;
+  try { await img.decode(); } catch { throw new Error('The lesson artwork did not load. Check your connection and try again.'); }
+  const canvas=document.createElement('canvas');
+  canvas.width=poster?640:img.naturalWidth;
+  canvas.height=poster?900:img.naturalHeight;
+  const scale=Math.max(canvas.width/img.naturalWidth,canvas.height/img.naturalHeight);
+  const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
+  canvas.getContext('2d').drawImage(img,(canvas.width-w)/2,(canvas.height-h)/2,w,h);
+  return canvas.toDataURL(poster?'image/jpeg':'image/png',0.92);
+}
+async function preparePowerPoint(lesson,artPath) {
+  const [PowerPoint,poster,logo]=await Promise.all([loadPowerPoint(),embeddedImage(artPath,true),embeddedImage('/art/rawafid-school-logo.png')]);
+  const blob=await buildDeck(PowerPoint,lesson,{poster,logo}).write({outputType:'blob',compression:true});
+  return {url:URL.createObjectURL(blob),name:deckFilename(lesson)};
+}
+
+export {buildDeck,deckFilename,preparePowerPoint};
