@@ -7,6 +7,8 @@ await mkdir('dist',{recursive:true});
 await cp('public','dist',{recursive:true});
 await mkdir('dist/vendor',{recursive:true});
 await Promise.all([
+  cp('node_modules/jspdf/dist/jspdf.umd.min.js','dist/vendor/jspdf.umd.min.js'),
+  cp('node_modules/jspdf/LICENSE','dist/vendor/jsPDF-LICENSE.txt'),
   cp('node_modules/pptxgenjs/dist/pptxgen.bundle.js','dist/vendor/pptxgen.bundle.js'),
   cp('node_modules/pptxgenjs/LICENSE','dist/vendor/PptxGenJS-LICENSE.txt'),
   cp('node_modules/jszip/LICENSE.markdown','dist/vendor/JSZip-LICENSE.txt')

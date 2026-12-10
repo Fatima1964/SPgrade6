@@ -17,29 +17,32 @@ function draw(){
  `<div class="section-tools"><h2>Student work</h2><div class="seg"><button data-a="t-scope" data-scope="waiting" aria-pressed="${scope==='waiting'}" class="${scope==='waiting'?'on':''}">Awaiting review</button><button data-a="t-scope" data-scope="all" aria-pressed="${scope==='all'}" class="${scope==='all'?'on':''}">All work</button></div></div>${work.filter(w=>scope==='all'||pending(w)).length?`<div class="panel">${work.filter(w=>scope==='all'||pending(w)).map(w=>`<div class="roster-item"><div><strong>${esc(username(w.student))} · ${esc(lesson(w.lesson).title)}</strong><small>${esc(desc[w.status]||labels(w.status))}</small></div><button class="btn ${pending(w)?'primary':'line'} small" data-a="t-review" data-id="${w.student}" data-lesson="${w.lesson}">${pending(w)?'Assess work':'View work'}</button></div>`).join('')}</div>`:`<div class="empty"><span class="role-icon">${bi('list',25)}</span><h3>${scope==='all'?'No work submitted yet':'Your review queue is clear'}</h3><p>${users.length?'Submitted exit tickets and mission responses appear here.':'Add your first student to the class roster to get started.'}</p>${users.length?'':'<button class="btn primary" data-a="t-account">Add student</button>'}</div>`}`}</main>`+footer();
 }
 
-function downloadButton(id='') {
-  return `<button type="button" class="btn line small" data-a="t-download" data-id="${id}">${bi('download',16)}Download PowerPoint</button>`;
+function downloadButtons(id='') {
+  return ['PowerPoint','PDF'].map(format=>`<button type="button" class="btn line small" data-a="t-download" data-id="${id}" data-format="${format}">${bi('download',16)}Download ${format}</button>`).join('');
 }
 function downloadsPage() {
   const options=state.catalog.map(d=>`<option value="${d.id}">${String(d.id).padStart(2,'0')}. ${esc(d.title)}</option>`).join('');
-  root.innerHTML=header('teacher')+`<main class="container inner-page"><a class="backlink" href="#teacher">${bi('back',15)} Teacher space</a><div class="eyeline"><i></i> Teacher workspace</div><h1>Lesson downloads</h1><div class="panel download-panel"><label for="download-lesson">Choose a reading lesson</label><select id="download-lesson">${options}</select><p>Each PowerPoint includes the full lesson, two practice activities, and an exit ticket. Story elements also includes a final quiz. Find the answer keys and assessment checklist in the speaker notes.</p>${downloadButton()}</div></main>`+footer();
+  root.innerHTML=header('teacher')+`<main class="container inner-page"><a class="backlink" href="#teacher">${bi('back',15)} Teacher space</a><div class="eyeline"><i></i> Teacher workspace</div><h1>Lesson downloads</h1><div class="panel download-panel"><label for="download-lesson">Choose a reading lesson</label><select id="download-lesson">${options}</select><p>Save the slides as a PowerPoint or a PDF. The PDF shows one slide per page. The PowerPoint includes answer keys and the assessment checklist in its speaker notes.</p><div class="btnset download-actions">${downloadButtons()}</div></div></main>`+footer();
 }
 async function downloadLesson(el) {
   const id=Number(el.dataset.id||document.getElementById('download-lesson')?.value);
+  const isPdf=el.dataset.format==='PDF', format=isPdf?'PDF':'PowerPoint';
+  const group=el.parentElement.querySelectorAll('[data-a="t-download"]');
   const original=el.innerHTML, view=state.view;
-  el.disabled=true;
-  el.textContent='Preparing PowerPoint…';
+  for(const button of group) button.disabled=true;
+  el.textContent=`Preparing ${format}…`;
   try {
     const [d,exporter]=await Promise.all([api({action:'exportLesson',id}),import('./deck-export.js')]);
     if(view!==state.view)return;
-    const file=await exporter.preparePowerPoint(d,art(id));
+    const prepare=isPdf?exporter.preparePdf:exporter.preparePowerPoint;
+    const file=await prepare(d,art(id));
     if(view!==state.view){URL.revokeObjectURL(file.url);return;}
-    modal('PowerPoint ready',`<p>${esc(d.title)} · ${slideCount(d.id)} slides</p><a class="btn primary" id="save-powerpoint" href="${esc(file.url)}" download="${esc(file.name)}">${bi('download',16)}Save PowerPoint</a>`);
-    const link=document.getElementById('save-powerpoint');
+    modal(`${format} ready`,`<p>${esc(d.title)} · ${slideCount(d.id)} slides</p><a class="btn primary" id="save-deck-file" href="${esc(file.url)}" download="${esc(file.name)}">${bi('download',16)}Save ${format}</a>`);
+    const link=document.getElementById('save-deck-file');
     link.closest('dialog').addEventListener('close',()=>setTimeout(()=>URL.revokeObjectURL(file.url),60000),{once:true});
     link.click();
   } finally {
-    el.disabled=false;
+    for(const button of group) button.disabled=false;
     el.innerHTML=original;
   }
 }
@@ -77,4 +80,4 @@ async function teacherSubmit(form,data){
  close();await teacherPage();flash('Assessment saved. The student will see your feedback.');
  }
 }
-export {teacherPage,teacherClick,teacherSubmit,downloadsPage,downloadButton};
+export {teacherPage,teacherClick,teacherSubmit,downloadsPage,downloadButtons};

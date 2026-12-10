@@ -1,6 +1,6 @@
 # Plotlight Reading Studio
 
-A Grade 6 English reading site for students who benefit from short passages, explicit modeling, and guided practice. It includes 28 illustrated decks, 168 slides, 56 practice questions, and 28 independent reading missions.
+A Grade 6 English reading site for students who benefit from short passages, explicit modeling, and guided practice. It includes 28 illustrated decks, 177 slides, 56 practice questions, and 28 independent reading missions.
 
 ## Deploy from GitHub to Netlify
 
@@ -12,7 +12,9 @@ A Grade 6 English reading site for students who benefit from short passages, exp
 
 ## Classroom routine
 
-Students may preview *The Lighthouse Lantern* before signing in. Signed-in learners can open every deck. Each deck teaches a skill in six slides: learning goal, reading passage, worked example, two practice questions with hints, and a written exit ticket. Read-aloud uses a voice available in the student's browser. The library includes filters and search.
+Students may preview *The Lighthouse Lantern* before signing in. Signed-in learners can open every deck. Most decks teach a skill in six slides: learning goal, reading passage, worked example, two practice questions with hints, and a written exit ticket. Read-aloud uses a voice available in the student's browser. The library includes filters and search. Story elements includes eight additional explanations and a final quick quiz.
+
+Teachers can download a PowerPoint or PDF from **Teacher space → Lesson downloads** or from the lesson viewer. PDFs show one slide per landscape page. PowerPoints include the teacher answer keys and assessment checklist in the speaker notes.
 
 After both practice questions, the student sends the exit ticket. In **Teacher space → Assessments**, select **Assess work**, rate all three criteria, and write feedback. **Return for revision** keeps the mission closed. **Release this mission** opens the independent passage for that student and lesson. Students view feedback in **My missions**. The teacher reviews the mission response and either requests another attempt or marks it complete. Use **Refresh** in either workspace to see work submitted on another device.
 

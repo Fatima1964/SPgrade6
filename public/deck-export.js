@@ -5,31 +5,30 @@ const ink = '252137', purple = '57428C', muted = '595569', paper = 'FEFCF8';
 const width = 13.333333, height = 7.5;
 const letters = ['A', 'B', 'C'];
 
-function buildDeck(PowerPoint, lesson, images) {
-  const ppt = new PowerPoint();
-  ppt.layout = 'LAYOUT_WIDE';
-  ppt.author = 'Rawafid School';
-  ppt.subject = 'Grade 6 Reading Studio';
-  ppt.title = `${lesson.title} | Plotlight`;
-  ppt.theme = { headFontFace: 'Arial', bodyFontFace: 'Arial', lang: 'en-US' };
+function composeSlides(lesson, images) {
+  const slides=[];
+  function addSlide() {
+    const slide={elements:[],notes:[]};
+    slides.push(slide);
+    return slide;
+  }
   const expansion = getExpansion(lesson.id);
   const total = slideCount(lesson.id);
   const id = String(lesson.id).padStart(2, '0');
 
   function box(s, x, y, w, h, fill) {
-    s.addShape(ppt.ShapeType.rect, { x, y, w, h, rectRadius: 0, line: {transparency: 100}, fill: {color: fill} });
+    s.elements.push({kind:'box', x,y,w,h,fill});
   }
   function text(s, value, x, y, w, h, size, opt = {}) {
-    s.addText(value, { x, y, w, h, fontFace:'Arial', fontSize:size, color:ink, margin:0,
-      valign:'mid', breakLine:false, paraSpaceAfter:0, paraSpaceBefore:0, ...opt });
+    s.elements.push({kind:'text',value,x,y,w,h,fontSize:size,color:ink,valign:'mid',...opt});
   }
   function label(s, value, x, y, w) {
     text(s, value, x,y,w,0.32,15,{bold:true,color:purple});
   }
   let pageNumber=1;
   function page(stage) {
-    const s = ppt.addSlide();
-    s.background = { color:paper };
+    const s = addSlide();
+    s.background = paper;
     label(s, stage, 0.7,0.44,11.9);
     box(s,0.7,6.92,11.93,0.015,'DCD6E2');
     text(s,`Rawafid School  /  Grade 6  /  ${lesson.title}`,0.7,7.01,10.5,0.22,10,{color:muted});
@@ -37,11 +36,11 @@ function buildDeck(PowerPoint, lesson, images) {
     return s;
   }
   function image(s, data, x, y, w, h, altText) {
-    s.addImage({data, x,y,w,h,altText});
+    s.elements.push({kind:'image',data,x,y,w,h,altText});
   }
 
-  const cover = ppt.addSlide();
-  cover.background = {color:ink};
+  const cover = addSlide();
+  cover.background = ink;
   image(cover,images.poster,8,0,width-8,height,lesson.hook);
   image(cover,images.logo,0.65,0.38,0.64,0.64,'Rawafid School');
   text(cover,`Plotlight   /   Grade 6   /   Lesson ${id}`,1.47,0.47,6.08,0.4,15,{bold:true,color:'F4D99B'});
@@ -53,7 +52,7 @@ function buildDeck(PowerPoint, lesson, images) {
     text(cover,String(i+1).padStart(2,'0'),0.7,y,0.5,0.57,16,{bold:true,color:'F4D99B'});
     text(cover,step,1.29,y,6.19,0.57,17,{color:'FFFFFF'});
   });
-  cover.addNotes([lesson.goal,lesson.rule,...lesson.steps]);
+  cover.notes=[lesson.goal,lesson.rule,...lesson.steps];
 
   const reading = page('Reading passage');
   text(reading,lesson.hook,0.7,0.97,11.95,0.78,34,{bold:true});
@@ -69,13 +68,13 @@ function buildDeck(PowerPoint, lesson, images) {
     text(reading,lesson.passage,0.7,1.96,11.75,2.15,24,{valign:'top'});
     const v=lesson.visual;
     const header=v.headers.map(value=>({text:value,options:{bold:true,color:'FFFFFF',fill:{color:purple}}}));
-    reading.addTable([header,...v.rows],{x:0.7,y:4.21,w:11.89,h:2.16,autoPage:false,
+    reading.elements.push({kind:'table',rows:[header,...v.rows],x:0.7,y:4.21,w:11.89,h:2.16,autoPage:false,
       fontFace:'Arial',fontSize:20,color:ink,fill:{color:'F0EDF5'},border:{type:'solid',pt:1,color:'FFFFFF'},
       margin:0.1,valign:'middle',align:'center'});
   } else {
     text(reading,lesson.passage,0.7,2.03,11.79,4.65,lesson.passage.split('\n').length>4?23:27,{valign:'top'});
   }
-  reading.addNotes([lesson.passage,...(lesson.miniGlossary||[])]);
+  reading.notes=[lesson.passage,...(lesson.miniGlossary||[])];
 
   function drawParts(slide,parts) {
     for(const part of parts) {
@@ -88,7 +87,7 @@ function buildDeck(PowerPoint, lesson, images) {
   for(const item of expansion?.explanations??[]) {
     const slide=page(item.topic);
     drawParts(slide,explanationLayout(item));
-    slide.addNotes([item.ask,'Suggested answer: '+item.answer]);
+    slide.notes=[item.ask,'Suggested answer: '+item.answer];
   }
 
   const model=page('Worked example');
@@ -102,7 +101,7 @@ function buildDeck(PowerPoint, lesson, images) {
     label(model,'Word help',0.7,5.70,11.8);
     text(model,lesson.miniGlossary.join('   •   '),0.7,6.06,11.8,0.64,15);
   }
-  model.addNotes([lesson.modelClue,lesson.model,...(lesson.miniGlossary||[])]);
+  model.notes=[lesson.modelClue,lesson.model,...(lesson.miniGlossary||[])];
 
   lesson.practice.forEach((item,i)=>{
     const s=page(`Guided practice  /  ${i+1} of ${lesson.practice.length}`);
@@ -114,7 +113,7 @@ function buildDeck(PowerPoint, lesson, images) {
       text(s,option,1.76,y+0.06,10.42,0.86,22);
     });
     text(s,'Use the passage on slide 2 to explain your choice.',0.72,6.32,11.7,0.35,16,{color:muted});
-    s.addNotes([`Answer: ${letters[item.correct]}. ${item.options[item.correct]}`,`Why: ${item.why}`,`Hint: ${item.hint}`]);
+    s.notes=[`Answer: ${letters[item.correct]}. ${item.options[item.correct]}`,`Why: ${item.why}`,`Hint: ${item.hint}`];
   });
   const exit=page('Exit ticket');
   text(exit,'Your turn to write',0.7,1.04,12,0.87,34,{bold:true});
@@ -122,33 +121,61 @@ function buildDeck(PowerPoint, lesson, images) {
   box(exit,0.7,4,11.92,2.01,'F4EAD6');
   text(exit,'Sentence starter',1.04,4.25,11.1,0.4,17,{bold:true,color:'805619'});
   text(exit,lesson.frame,1.04,4.82,11.12,0.95,23);
-  exit.addNotes(['Assessment checklist',...lesson.exitCriteria.map((value,i)=>`${i+1}. ${value}`)]);
+  exit.notes=['Assessment checklist',...lesson.exitCriteria.map((value,i)=>`${i+1}. ${value}`)];
   if(expansion) {
     const quiz=expansion.quiz;
     const slide=page('Quick quiz');
     drawParts(slide,quizLayout(quiz));
-    slide.addNotes(['Answer key. Accept equivalent wording.',...quiz.questions.map(({q,a},i)=>(i+1)+'. '+q+' '+a)]);
+    slide.notes=['Answer key. Accept equivalent wording.',...quiz.questions.map(({q,a},i)=>(i+1)+'. '+q+' '+a)];
+  }
+  return slides;
+}
+
+function buildDeck(PowerPoint, lesson, images) {
+  const ppt = new PowerPoint();
+  ppt.layout = 'LAYOUT_WIDE';
+  ppt.author = 'Rawafid School';
+  ppt.subject = 'Grade 6 Reading Studio';
+  ppt.title = `${lesson.title} | Plotlight`;
+  ppt.theme = { headFontFace: 'Arial', bodyFontFace: 'Arial', lang: 'en-US' };
+  for(const page of composeSlides(lesson,images)) {
+    const slide=ppt.addSlide();
+    slide.background={color:page.background};
+    for(const {kind,value,rows,...options} of page.elements) {
+      if(kind==='text') slide.addText(value,{fontFace:'Arial',margin:0,breakLine:false,paraSpaceAfter:0,paraSpaceBefore:0,...options});
+      if(kind==='box') slide.addShape(ppt.ShapeType.rect,{...options,line:{transparency:100},fill:{color:options.fill}});
+      if(kind==='image') slide.addImage(options);
+      if(kind==='table') slide.addTable(rows,options);
+    }
+    slide.addNotes(page.notes);
   }
   return ppt;
 }
 
-function deckFilename(lesson) {
+function deckFilename(lesson,extension='pptx') {
   const slug=lesson.title.normalize('NFKD').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'');
-  return `Plotlight-Grade-6-${String(lesson.id).padStart(2,'0')}-${slug}.pptx`;
+  return `Plotlight-Grade-6-${String(lesson.id).padStart(2,'0')}-${slug}.${extension}`;
 }
 
-let scriptPromise;
-function loadPowerPoint() {
-  if (!scriptPromise) {
-    scriptPromise=new Promise((resolve,reject)=>{
+const libraries=new Map();
+
+function loadLibrary(url, name, getConstructor) {
+  if(!libraries.has(url)) {
+    const loading=new Promise((resolve,reject)=>{
       const script=document.createElement('script');
-      script.src='/vendor/pptxgen.bundle.js';
-      script.onload=()=> typeof PptxGenJS === 'function' ? resolve(PptxGenJS) : reject(new Error('PowerPoint tools did not load. Please try again.'));
-      script.onerror=()=>reject(new Error('PowerPoint tools did not load. Check your connection and try again.'));
+      const fail=()=>{script.remove();reject(new Error(name+' tools did not load. Check your connection and try again.'));};
+      script.src=url;
+      script.onload=()=>{
+        const library=getConstructor();
+        if(typeof library==='function') resolve(library);
+        else fail();
+      };
+      script.onerror=fail;
       document.head.append(script);
-    }).catch(error=>{ scriptPromise=undefined; throw error; });
+    }).catch(error=>{libraries.delete(url);throw error;});
+    libraries.set(url,loading);
   }
-  return scriptPromise;
+  return libraries.get(url);
 }
 async function embeddedImage(path, poster=false) {
   const img=new Image();
@@ -173,12 +200,30 @@ async function writePowerPoint(deck,Zip,outputType='blob') {
   zip.file(manifest,validTypes);
   return zip.generateAsync({type:outputType,compression:'DEFLATE',mimeType:'application/vnd.openxmlformats-officedocument.presentationml.presentation'});
 }
-async function preparePowerPoint(lesson,artPath) {
+async function lessonImages(lesson,artPath) {
   const required=getExpansion(lesson.id)?.explanations.filter(s=>s.scene)??[];
   const sceneImages=Promise.all(required.map(async item=>[item.scene,await embeddedImage('/art/lighthouse-'+item.scene+'.jpg')]));
-  const [PowerPoint,poster,logo,scenes]=await Promise.all([loadPowerPoint(),embeddedImage(artPath,true),embeddedImage('/art/rawafid-school-logo.png'),sceneImages]);
-  const blob=await writePowerPoint(buildDeck(PowerPoint,lesson,{poster,logo,scenes:Object.fromEntries(scenes)}),window.JSZip);
+  const [poster,logo,scenes]=await Promise.all([embeddedImage(artPath,true),embeddedImage('/art/rawafid-school-logo.png'),sceneImages]);
+  return {poster,logo,scenes:Object.fromEntries(scenes)};
+}
+
+async function preparePowerPoint(lesson,artPath) {
+  const [PowerPoint,images]=await Promise.all([
+    loadLibrary('/vendor/pptxgen.bundle.js','PowerPoint',()=>typeof PptxGenJS==='function'?PptxGenJS:undefined),
+    lessonImages(lesson,artPath)
+  ]);
+  const blob=await writePowerPoint(buildDeck(PowerPoint,lesson,images),window.JSZip);
   return {url:URL.createObjectURL(blob),name:deckFilename(lesson)};
 }
 
-export {buildDeck,deckFilename,preparePowerPoint,writePowerPoint};
+async function preparePdf(lesson,artPath) {
+  const [PDF,images,{buildPdf}]=await Promise.all([
+    loadLibrary('/vendor/jspdf.umd.min.js','PDF',()=>window.jspdf?.jsPDF),
+    lessonImages(lesson,artPath),
+    import('./pdf-export.js')
+  ]);
+  const blob=buildPdf(PDF,lesson,composeSlides(lesson,images)).output('blob');
+  return {url:URL.createObjectURL(blob),name:deckFilename(lesson,'pdf')};
+}
+
+export {buildDeck,composeSlides,deckFilename,preparePowerPoint,preparePdf,writePowerPoint};

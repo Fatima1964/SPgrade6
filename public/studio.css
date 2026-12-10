@@ -14,3 +14,5 @@ dialog{border:1px solid var(--line);border-radius:19px;width:min(480px,calc(100v
 
 .reader-nav .dots{flex-wrap:wrap;justify-content:center;max-width:52%}.slide-content form[data-f="quick-quiz"] label{display:block;margin:1rem 0}.slide-content form[data-f="quick-quiz"] textarea{display:block;width:100%}
 .slide-layout.quiz-layout{display:block}.quiz-layout .slide-art{display:none}.quiz-layout .slide-content{max-width:52rem;margin:auto}
+
+.download-actions{flex-wrap:wrap}

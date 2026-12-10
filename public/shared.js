@@ -45,7 +45,7 @@ const footer=()=>`<footer><a class="footbrand" href="#home">${bi('book',19)} Plo
 function signIn(role,returnTo=''){
  if(state.auth.classroomReady===false){
   if(role==='teacher'){
-   modal('Teacher workspace','<p>Use the private teacher studio to download a lesson PowerPoint while sign-in is being set up here.</p><a class="btn primary" href="https://plotlight-reading-studio.fatima1964.chatgpt.site/#teacher/downloads">Open teacher downloads</a>');
+   modal('Teacher workspace','<p>Use the private teacher studio to download lesson slides as PowerPoint or PDF while sign-in is being set up here.</p><a class="btn primary" href="https://plotlight-reading-studio.fatima1964.chatgpt.site/#teacher/downloads">Open teacher downloads</a>');
    return;
   }
   modal('Classroom setup in progress', '<p>Your teacher is connecting the classroom. The featured reading lesson is available to preview now.</p><button class="btn primary" data-a="close">Close</button>');

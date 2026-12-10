@@ -1,6 +1,6 @@
 import {getExpansion,exitIndex,slideCount} from './lesson-expansions.js';
 import {root,dialog,state,categories,catStyle,art,esc,bi,badge,labels,visual,paragraphs,api,getWork,reload,modal,close,flash,errorForm,clearSpeech,read,route,header,footer,signIn,studentFeedback} from './shared.js';
-import {teacherPage,teacherClick,teacherSubmit,downloadsPage,downloadButton} from './teacher.js';
+import {teacherPage,teacherClick,teacherSubmit,downloadsPage,downloadButtons} from './teacher.js';
 function slideNames(id) {
  const extra=getExpansion(id);
  return ['Meet the skill','Read the text',...(extra?.explanations.map(item=>item.topic)??[]),'Worked example','Practice 1','Practice 2','Exit ticket',...(extra?['Quick quiz']:[])];
@@ -34,7 +34,7 @@ async function openDeck(id,step=0){
  const w=getWork(id);if(w)state.attempts[key]=[...w.practice];
  renderSlide();
 }
-function slideTools(d){return `<div class="deck-tools">${state.user?.role==='teacher'?downloadButton(d.id):''}<button class="btn line small" data-a="read">${bi('volume',16)}Read aloud</button><button class="icon bordered" data-a="expand" aria-label="Full screen">${bi('expand',16)}</button></div>`;}
+function slideTools(d){return `<div class="deck-tools">${state.user?.role==='teacher'?downloadButtons(d.id):''}<button class="btn line small" data-a="read">${bi('volume',16)}Read aloud</button><button class="icon bordered" data-a="expand" aria-label="Full screen">${bi('expand',16)}</button></div>`;}
 function renderSlide(){
  clearSpeech();const d=state.lesson,s=state.slide,key=markId(d.id),w=getWork(d.id),picks=state.attempts[key];
  const extra=getExpansion(d.id),sectionNames=slideNames(d.id),exit=exitIndex(d.id);
